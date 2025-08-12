@@ -1,6 +1,7 @@
 # Selected problems
 
 # Interview structure
+[Structure](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-Structure)
 
 # Interview summary
 
