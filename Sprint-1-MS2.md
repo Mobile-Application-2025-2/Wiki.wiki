@@ -1,4 +1,8 @@
 # Selected problems
+* Marketplace 
+* Brodedelivry
+* Encuentros
+* Académic Traking
 
 # Interview structure
 [Structure](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-Structure)
