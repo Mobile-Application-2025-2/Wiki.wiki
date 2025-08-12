@@ -4,7 +4,7 @@
 ---
 
 ## Introducción
-Hola, gracias por participar en esta entrevista. El objetivo es entender tu experiencia, necesidades y contexto en relación con [problema]. No hay respuestas correctas o incorrectas, lo importante es tu punto de vista. La información será utilizada únicamente con fines académicos.
+Hola, gracias por participar en esta entrevista. El objetivo es entender tu experiencia, necesidades y contexto en relación con [problema y explicar problema].
 
 ## Preguntas y Justificación
 
