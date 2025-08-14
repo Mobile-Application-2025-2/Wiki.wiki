@@ -31,4 +31,8 @@ Actualmente, muchas transacciones se hacen en redes sociales o grupos de mensaje
 ---
 # Audio
 
+---
+
 # Transcription
+
+---
