@@ -25,3 +25,10 @@ Hello, thank you for participating in this interview. The goal is to understand 
 | 9 | **If you could change something in the process, what would you improve or add?** | To identify unmet needs and design opportunities (*Why* and solution vision). |
 | 10 | **How often do you review or update your academic progress?** | To determine recurrence and relevance for prioritization (*What* and context). |
 ---
+# Audio
+
+---
+
+# Transcription
+
+---
