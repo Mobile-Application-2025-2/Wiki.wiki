@@ -9,7 +9,7 @@
 
 # Interview summary
 
-* [Interview 1](url)
+* [Interview 1](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Interview-1-Brodelivery-Cesar-Avellaneda)
 * [Interview 2](url)
 * [Interview 3](url)
 * [Interview 4](url)
