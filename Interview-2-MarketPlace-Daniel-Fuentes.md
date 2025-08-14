@@ -1,6 +1,6 @@
 **Proyecto:** University marketplace / bartering app  
-**Entrevistador(a):** Daniel Fuentes
-**Entrevistado(a):** [Iniciales o nombre ficticio]  
+**Entrevistador(a):** Daniel Fuentes  
+**Entrevistado(a):** DM  
 ---
 
 ## Introducción
