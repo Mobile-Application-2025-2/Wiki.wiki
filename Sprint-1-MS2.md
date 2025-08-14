@@ -18,8 +18,8 @@
 
 # Situations
 
-* [Interview 1](url)
-* [Interview 2](url)
+* [Interview 1 Brodelivery Cesar Avellaneda](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Interview-1-Brodelivery-Cesar-Avellaneda)
+* [Interview 2 MarketPlace Daniel Fuentes](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Interview-2-MarketPlace-Daniel-Fuentes)
 * [Interview 3](url)
 * [Interview 4](url)
 * [Interview 5](url)
