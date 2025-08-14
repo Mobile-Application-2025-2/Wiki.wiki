@@ -28,3 +28,10 @@ Actualmente, muchas transacciones se hacen en redes sociales o grupos de mensaje
 | 9 | **If there were an app exclusively for the university community, how would you use it and what should it have?** | I would use it to filter by product/service, with reviews and integrated payments. |
 | 10 | **How often do you buy or sell within the university?** | I buy once or twice a week; I sell two or three times per semester. |
 ---
+# Audio
+
+---
+
+# Transcription
+
+---
