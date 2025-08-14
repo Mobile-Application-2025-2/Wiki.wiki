@@ -1,30 +1,31 @@
 # Structure
-### **Proyecto:** University marketplace / bartering app  
-### **Entrevistador(a):** Daniel Fuentes  
-### **Entrevistado(a):** DM  
+### **Problem:** University marketplace / bartering app  
+### **Interviewer:** Daniel Fuentes  
+### **Interviewee:** DM  
 ---
 
-### Introducción
-Hola, gracias por participar en esta entrevista.  
-El objetivo es entender tu experiencia, necesidades y contexto en relación con la compra, venta, intercambio o promoción de productos y servicios dentro de la comunidad universitaria.  
+### Introduction
+Hello, thank you for participating in this interview.  
+The goal is to understand your experience, needs, and context regarding the buying, selling, exchanging, or promoting of products and services within the university community.  
 
-En las universidades, además de materiales académicos, existen muchos otros bienes y servicios que estudiantes, profesores y empleados ofrecen o necesitan: desde comida casera, accesorios, ropa y dispositivos electrónicos, hasta servicios como tutorías o reparaciones. Sin embargo, gran parte de estas oportunidades de compra-venta no se aprovechan porque las plataformas existentes no están pensadas para un público universitario, lo que dificulta encontrar ofertas relevantes, seguras y organizadas.  
-Actualmente, muchas transacciones se hacen en redes sociales o grupos de mensajería, que suelen ser desordenados, poco confiables y limitados en alcance. Una solución enfocada exclusivamente en la comunidad universitaria podría optimizar la forma en que conectamos oferta y demanda dentro del campus.
+In universities, besides academic materials, there are many other goods and services that students, professors, and staff offer or need: from homemade food, accessories, clothing, and electronic devices, to services such as tutoring or repairs. However, many of these buying and selling opportunities are not fully taken advantage of because existing platforms are not designed for a university audience, making it difficult to find relevant, safe, and organized offers.  
+Currently, many transactions take place on social media or messaging groups, which tend to be disorganized, unreliable, and limited in reach. A solution focused exclusively on the university community could optimize the way we connect supply and demand on campus.
 
 ---
 
 ### Summary
 
-| # | Pregunta | Justificación |
+| # | Question | Justification |
 |---|----------|---------------|
-| 1 | **¿Puedes describir cómo sueles comprar o vender productos y servicios dentro de la universidad?** | Obtener una visión general del proceso actual para identificar contexto, pasos y actores (*What* y *Who*). |
-| 2 | **Cuéntame sobre la última vez que compraste o vendiste algo en la universidad (puede ser comida, accesorios, dispositivos o cualquier servicio).** | Profundizar en una experiencia concreta para extraer detalles de acciones, emociones y obstáculos (*What*, *How* y *Why*). |
-| 3 | **¿Qué estabas haciendo justo antes de decidir comprar o vender ese producto/servicio?** | Comprender el contexto previo y posibles desencadenantes (*Who* y *What*). |
-| 4 | **¿Qué pasos seguiste desde que decidiste buscar u ofrecerlo hasta que cerraste la transacción (o no se concretó)?** | Identificar acciones, decisiones y barreras en el proceso (*How*). |
-| 5 | **¿Cómo te sentiste durante ese proceso de búsqueda, negociación o venta?** | Detectar emociones y percepciones que revelen motivaciones o frustraciones (*Why*). |
-| 6 | **¿Qué personas u organizaciones estuvieron involucradas (compañeros, negocios, grupos en redes, etc.)?** | Identificar actores y su influencia en el proceso (*Who*). |
-| 7 | **¿Por qué crees que fue fácil o difícil concretar esa compra o venta?** | Recoger hipótesis y causas percibidas del problema (*Why*). |
-| 8 | **¿Qué resultado obtuviste y cómo te afectó (económica, académica o emocionalmente)?** | Comprender el impacto y las consecuencias de la experiencia (*How* y *Why*). |
-| 9 | **Si existiera una aplicación exclusiva para la comunidad universitaria que conecte a estudiantes, profesores y empleados para vender, intercambiar o promocionar productos y servicios, ¿cómo la usarías y qué debería tener?** | Detectar expectativas, funcionalidades deseadas y posibles soluciones (*Why* y visión futura). |
-| 10 | **¿Con qué frecuencia compras o vendes productos o servicios dentro de la universidad?** | Evaluar la recurrencia del problema para priorizar su relevancia (*What* y contexto). |
+| 1 | **Can you describe how you usually buy or sell products and services within the university?** | Obtain an overview of the current process to identify context, steps, and actors (*What* and *Who*). |
+| 2 | **Tell me about the last time you bought or sold something at the university (it could be food, accessories, devices, or any service).** | Delve into a specific experience to extract details of actions, emotions, and obstacles (*What*, *How*, and *Why*). |
+| 3 | **What were you doing right before you decided to buy or sell that product/service?** | Understand the prior context and possible triggers (*Who* and *What*). |
+| 4 | **What steps did you follow from the moment you decided to look for or offer it until you closed the transaction (or it didn’t go through)?** | Identify actions, decisions, and barriers in the process (*How*). |
+| 5 | **How did you feel during that search, negotiation, or selling process?** | Detect emotions and perceptions that reveal motivations or frustrations (*Why*). |
+| 6 | **What people or organizations were involved (classmates, businesses, social media groups, etc.)?** | Identify actors and their influence in the process (*Who*). |
+| 7 | **Why do you think it was easy or difficult to complete that purchase or sale?** | Gather hypotheses and perceived causes of the problem (*Why*). |
+| 8 | **What result did you get and how did it affect you (economically, academically, or emotionally)?** | Understand the impact and consequences of the experience (*How* and *Why*). |
+| 9 | **If there were an app exclusively for the university community that connected students, professors, and staff to sell, exchange, or promote products and services, how would you use it and what should it have?** | Identify expectations, desired features, and possible solutions (*Why* and future vision). |
+| 10 | **How often do you buy or sell products or services within the university?** | Assess the recurrence of the problem to prioritize its relevance (*What* and context). |
+
 
