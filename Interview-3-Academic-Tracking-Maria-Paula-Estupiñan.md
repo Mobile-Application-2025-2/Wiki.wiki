@@ -25,10 +25,3 @@ Hola, gracias por participar en esta entrevista. El objetivo es entender tu expe
 | 9 | **Si pudieras cambiar algo en el proceso, ¿qué mejorarías o agregarías?** | Descubrir necesidades insatisfechas y oportunidades de diseño (*Why* y visión de solución). |
 | 10 | **¿Con qué frecuencia revisas o actualizas tu progreso académico?** | Determinar recurrencia y relevancia para priorizar (*What* y contexto). |
 ---
-# Audio
-
----
-
-# Transcription
-
----
