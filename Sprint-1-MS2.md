@@ -15,8 +15,8 @@
 
 # Interview summary
 
-* [Interview summary] (https://github.com/Mobile-Application-2025-2/Wiki/wiki/Interview-summary)
-* [Interview Audios and transcripts] (https://github.com/Mobile-Application-2025-2/Wiki/wiki/Interviews)
+* [Interview summary](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Interview-summary)
+* [Interview Audios and transcripts](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Interviews)
 
 # Situations
 
