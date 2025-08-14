@@ -6,7 +6,7 @@
 
 ### Introduction 
 
-Hello, thank you for participating in this interview. The goal is to understand your experience, needs, and challenges when tracking your academic progress, both for the current semester and your overall degree advancement. We want to learn how you manage your grades, your progress in the curriculum, and how you use (or don’t use) the tools provided by the university, so we can identify areas for improvement and potential solutions.
+Hello, and thank you in advance for taking part in this interview. Our goal is to understand your experiences, needs, and challenges in tracking your academic progress, both for the current semester and your overall degree advancement. We’d like to learn how you manage your grades, monitor your progress through the curriculum, and how you use (or choose not to use) the tools provided by the university. This will help us identify areas for improvement and potential solutions.
 
 ---
 
@@ -24,11 +24,4 @@ Hello, thank you for participating in this interview. The goal is to understand 
 | 8 | **What result did you get and how did it affect your academic planning?** | To measure the impact of tracking on decision-making (*How* and *Why*). |
 | 9 | **If you could change something in the process, what would you improve or add?** | To identify unmet needs and design opportunities (*Why* and solution vision). |
 | 10 | **How often do you review or update your academic progress?** | To determine recurrence and relevance for prioritization (*What* and context). |
----
-# Audio
-
----
-
-# Transcription
-
 ---
