@@ -1,10 +1,10 @@
 # Structure
-**Proyecto:** University marketplace / bartering app  
-**Entrevistador(a):** Daniel Fuentes  
-**Entrevistado(a):** DM  
+### **Proyecto:** University marketplace / bartering app  
+### **Entrevistador(a):** Daniel Fuentes  
+### **Entrevistado(a):** DM  
 ---
 
-## Introducción
+### Introducción
 Hola, gracias por participar en esta entrevista.  
 El objetivo es entender tu experiencia, necesidades y contexto en relación con la compra, venta, intercambio o promoción de productos y servicios dentro de la comunidad universitaria.  
 
@@ -13,7 +13,7 @@ Actualmente, muchas transacciones se hacen en redes sociales o grupos de mensaje
 
 ---
 
-## Preguntas y Justificación
+### Preguntas y Justificación
 
 | # | Pregunta | Justificación |
 |---|----------|---------------|
