@@ -6,12 +6,6 @@
 
 ### Introduction 
 
-Hola, gracias por participar en esta entrevista. El objetivo es entender tu experiencia, necesidades y dificultades al momento de llevar el seguimiento de tu progreso académico, tanto en el semestre actual como en tu avance total de carrera. Queremos conocer cómo gestionas tus notas, tu avance en el plan de estudios y cómo utilizas (o no) las herramientas que ofrece la universidad, para así identificar áreas de mejora y oportunidades de solución.
-
----
-
-### Introduction 
-
 Hello, thank you for participating in this interview. The goal is to understand your experience, needs, and challenges when tracking your academic progress, both for the current semester and your overall degree advancement. We want to learn how you manage your grades, your progress in the curriculum, and how you use (or don’t use) the tools provided by the university, so we can identify areas for improvement and potential solutions.
 
 ---
