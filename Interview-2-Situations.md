@@ -14,7 +14,7 @@
 ### Difficulty Coordinating a Sale
 | What? | How? | Why? | Who? |
 |-------|------|------|------|
-| The interviewee faced delays in meeting the buyer of the laptop stand. | Both had conflicting schedules, so it took several days to find a convenient time to meet. | There is no centralized system in the university for matching buyers and sellers efficiently, making coordination more complicated. | The interviewee, the buyer, and indirectly the faculty community through the group chat used to find the buyer. |
+| The interviewee faced delays in meeting the buyer of the laptop. | Both had conflicting schedules, so it took several days to find a convenient time to meet. | There is no centralized system in the university for matching buyers and sellers efficiently, making coordination more complicated. | The interviewee, the buyer, and indirectly the faculty community through the group chat used to find the buyer. |
 
 # Situation 4
 ### Lack of a Centralized Marketplace
