@@ -1,3 +1,4 @@
+# Structure
 **Proyecto:** University marketplace / bartering app  
 **Entrevistador(a):** Daniel Fuentes  
 **Entrevistado(a):** DM  
@@ -28,3 +29,6 @@ Actualmente, muchas transacciones se hacen en redes sociales o grupos de mensaje
 | 10 | **¿Con qué frecuencia compras o vendes productos o servicios dentro de la universidad?** | Evaluar la recurrencia del problema para priorizar su relevancia (*What* y contexto). |
 
 ---
+# Audio
+
+# Transcription
