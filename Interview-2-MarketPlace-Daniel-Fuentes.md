@@ -28,11 +28,3 @@ Actualmente, muchas transacciones se hacen en redes sociales o grupos de mensaje
 | 9 | **Si existiera una aplicación exclusiva para la comunidad universitaria que conecte a estudiantes, profesores y empleados para vender, intercambiar o promocionar productos y servicios, ¿cómo la usarías y qué debería tener?** | Detectar expectativas, funcionalidades deseadas y posibles soluciones (*Why* y visión futura). |
 | 10 | **¿Con qué frecuencia compras o vendes productos o servicios dentro de la universidad?** | Evaluar la recurrencia del problema para priorizar su relevancia (*What* y contexto). |
 
----
-# Audio
-
----
-
-# Transcription
-
----
