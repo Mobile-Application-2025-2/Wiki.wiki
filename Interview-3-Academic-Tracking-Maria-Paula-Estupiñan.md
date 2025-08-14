@@ -10,18 +10,24 @@ Hola, gracias por participar en esta entrevista. El objetivo es entender tu expe
 
 ---
 
-## Preguntas y Justificación  
+### Introduction 
 
-| # | Pregunta | Justificación |
+Hello, thank you for participating in this interview. The goal is to understand your experience, needs, and challenges when tracking your academic progress, both for the current semester and your overall degree advancement. We want to learn how you manage your grades, your progress in the curriculum, and how you use (or don’t use) the tools provided by the university, so we can identify areas for improvement and potential solutions.
+
+---
+
+## Summary
+
+| # | Question | Answer |
 |---|----------|---------------|
-| 1 | **¿Puedes describir cómo actualmente llevas el registro de tus calificaciones y avance académico?** | Obtener una visión general del método y herramientas que usa el estudiante (*What* y *Who*). |
-| 2 | **Cuéntame sobre la última vez que intentaste calcular tu promedio o revisar tu avance en la carrera.** | Identificar pasos reales que sigue el estudiante y posibles problemas (*What*, *How* y *Why*). |
-| 3 | **¿Qué estabas haciendo justo antes de decidir revisar o actualizar tu seguimiento académico?** | Entender el contexto y desencadenantes de la acción (*Who* y *What*). |
-| 4 | **¿Cómo realizaste ese proceso? Por ejemplo, las herramientas que usaste o pasos que seguiste.** | Analizar el flujo de acciones y uso de recursos (*How*). |
-| 5 | **¿Cómo te sentiste al usar esas herramientas o métodos?** | Captar emociones que pueden indicar frustraciones o satisfacción (*Why*). |
-| 6 | **¿Hubo otras personas involucradas o que te ayudaran a entender tus resultados?** | Detectar si el estudiante depende de asesores, profesores o compañeros (*Who*). |
-| 7 | **¿Por qué crees que el proceso actual es así de fácil o difícil?** | Obtener percepciones sobre causas y barreras (*Why*). |
-| 8 | **¿Qué resultado obtuviste y cómo afectó tu planificación académica?** | Medir el impacto del seguimiento en la toma de decisiones (*How* y *Why*). |
-| 9 | **Si pudieras cambiar algo en el proceso, ¿qué mejorarías o agregarías?** | Descubrir necesidades insatisfechas y oportunidades de diseño (*Why* y visión de solución). |
-| 10 | **¿Con qué frecuencia revisas o actualizas tu progreso académico?** | Determinar recurrencia y relevancia para priorizar (*What* y contexto). |
+| 1 | **Can you describe how you currently keep track of your grades and academic progress?** | To get a general overview of the student’s method and tools (*What* and *Who*). |
+| 2 | **Tell me about the last time you tried to calculate your GPA or review your degree progress.** | To identify the actual steps the student follows and possible issues (*What*, *How*, and *Why*). |
+| 3 | **What were you doing right before you decided to review or update your academic tracking?** | To understand the context and triggers for the action (*Who* and *What*). |
+| 4 | **How did you carry out that process? For example, the tools you used or the steps you followed.** | To analyze the sequence of actions and resource usage (*How*). |
+| 5 | **How did you feel while using those tools or methods?** | To capture emotions that may indicate frustration or satisfaction (*Why*). |
+| 6 | **Were there other people involved or who helped you understand your results?** | To determine whether the student relies on advisors, professors, or classmates (*Who*). |
+| 7 | **Why do you think the current process is as easy or difficult as it is?** | To gather perceptions about causes and barriers (*Why*). |
+| 8 | **What result did you get and how did it affect your academic planning?** | To measure the impact of tracking on decision-making (*How* and *Why*). |
+| 9 | **If you could change something in the process, what would you improve or add?** | To identify unmet needs and design opportunities (*Why* and solution vision). |
+| 10 | **How often do you review or update your academic progress?** | To determine recurrence and relevance for prioritization (*What* and context). |
 ---
