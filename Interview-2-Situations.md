@@ -2,22 +2,23 @@
 ### Buying Snacks
 | What? | How? | Why? | Who? |
 |-------|------|------|------|
-| The interviewee bought brownies and cookies from a student seller during a class break. | They contacted the seller via WhatsApp, agreed to meet in a hallway, and paid in cash. The process was fast and informal. | They were hungry during class and wanted a quick, affordable snack without leaving campus. | The interviewee, the student snack seller, and classmates who recommended her. |
+| The interviewee needed to buy snacks during a class break but didn't want from a vending machine. | He relied on friend recommendation, then went where the table was, search if there was something we liked. | There is no single platform to quickly locate and contact sellers and know the available products. | The interviewee, classmates who recommended the seller, and the student selling snacks. |
 
 # Situation 2
 ### Selling a Laptop Stand
 | What? | How? | Why? | Who? |
 |-------|------|------|------|
-| The interviewee sold an adjustable laptop stand to a classmate from another semester. | They took photos, posted them in a faculty WhatsApp group, and coordinated the delivery in the library. | They no longer used the stand and wanted to make some extra money while freeing up space. | The interviewee, the buyer, and a friend who helped arrange the delivery. |
+| The interviewee sold an adjustable laptop stand to a classmate from another semester. | They took photos, posted them in a WhatsApp group and instagram histories, and coordinated the delivery in the library. | They no longer used the stand and wanted to make some extra money while freeing up space. | The interviewee, the buyer, and a friend who helped arrange the delivery. |
 
 # Situation 3
 ### Difficulty Coordinating a Sale
 | What? | How? | Why? | Who? |
 |-------|------|------|------|
-| The interviewee faced delays in meeting the buyer of the laptop. | Both had conflicting schedules, so it took several days to find a convenient time to meet. | There is no centralized system in the university for matching buyers and sellers efficiently, making coordination more complicated. | The interviewee, the buyer, and indirectly the faculty community through the group chat used to find the buyer. |
+| The interviewee faced delays in meeting the buyer of the laptop. | Both had conflicting schedules, so it took several days to find a convenient time to meet. | There is no centralized system in the university for matching buyers and sellers efficiently, making coordination more complicated. | The interviewee and the buyer. |
 
 # Situation 4
-### Lack of a Centralized Marketplace
+### Scattered Information and Missed Opportunities
 | What? | How? | Why? | Who? |
 |-------|------|------|------|
-| The interviewee had to use different channels (friends, WhatsApp groups, in-person contacts) to buy and sell items. | They relied on word-of-mouth and informal chats without a structured platform, which sometimes made finding products easy (snacks) and sometimes hard (laptop stand). | There is no dedicated app or platform for the university community to trade products and services in an organized, trustworthy way. | The interviewee, student sellers and buyers, classmates, and the informal groups where the exchanges happen. |
+| The interviewee often has to search in multiple informal channels to find or offer products and services within the university. | They alternate between asking friends, checking different WhatsApp groups, instagram histories and profiles. | This fragmentation makes it hard to know who is selling, what is available, and if the information is up-to-date. | The interviewee, classmates, group chat members, and occasional sellers or buyers scattered across different platforms. |
+
