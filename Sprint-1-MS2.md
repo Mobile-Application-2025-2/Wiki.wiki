@@ -32,5 +32,3 @@
 # Brainstorming
 
 # Solution prototype
-
-La idea para las entrevistas en la seccion situations y en interview summary, es que creen su propia pagina. En dicha pagina que esten las 4 situaciones y el video/audio y transcripcion de este de la entrevista (si no saben como linkear paginas, en los sprints esta maso como)
