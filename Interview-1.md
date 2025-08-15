@@ -30,16 +30,16 @@ C: And what would you have liked to change in that case?
 JA: Since it’s sometimes not easy to have a good schedule, being able to order from a store so the order is ready for pickup, or alternatively, having them deliver it to the university would be the solutions I see for these situations.
 
 
-Resumen de la entrevista ajustada al formato de preguntas.
-| # | Pregunta | Respuesta |
-|---|----------|---------------|
-| 1 | **¿Puedes describir un día típico en el que necesitabas comprar algo en la universidad y no tenias el tiempo?** | Claro que si, casi todos los días me pasa que por mi horario no tengo mucho espacio entre clases y por mi presupuesto no suelo almorzar en los sitios aledaños a la universidad, por lo que para almorzar tengo que desplazarme más y por la falta de tiempo tengo que almorzar tarde al terminar mi jornada académica |
-| 2 | **Cuéntame sobre la última vez que enfrentaste tener que ir a comprar algo y que se inconveniente** | Hace poco estaba cómodamente en un salón dentro de la universidad haciendo mis actividades académicas y tuve que pausar esto para poder ir a almorzar. |
-| 3 | **¿Qué estabas haciendo justo antes de que ocurriera esa situación?** | Estaba estudiando en un salón con mi computador y cuadernos sobre la mesa.|
-| 4 | **¿Cómo actuaste o qué pasos seguiste para manejar la situación?** | Tuve que tomar la decisión de si quería seguir con mi ritmo de trabajo y aguantar un poco de hambre o hacer un impase de alrededor de 20-40 minutos para poder ir a comprar comida|
-| 5 | **¿Cómo te sentiste durante esa experiencia?** |Me sentí fastidiado porque tenia un ritmo de trabajo muy agradable, pero tampoco quería aguantarme las ganas de comer hasta terminar|
-| 6 | **¿Qué personas más estuvieron involucradas o influyeron en la situación?** |Particularmente en esta situación nadie, pero me ha pasado lo mismo con grupos de trabajo o amigos, que por lo general comen mucho antes que yo y tengo que tomar la decisión de dejar a mis amigos un rato para poder ir a comer o como pasa con los grupos de trabajo que si tengo que esperar a terminar la reunión para ahora si poder ir a comer. |
-| 7 | **¿Por qué crees que la situación ocurrió de esa manera?** |Porque debido a los horarios a veces mis horarios de comida no van acordes con los de los demás y los sitios que frecuento añaden tiempo a la maniobra que representa el ir a comprar mi almuerzo. |
-| 8 | **¿Qué resultado obtuviste y cómo te afectó?** |El resultado es dejar de convivir con mis compañeros o tener que aguantar hambre con mi grupo de trabajo.|
-| 9 | **Si pudieras cambiar algo en ese momento, ¿Qué habrías hecho diferente?** | Debido a que a veces no es tan fácil tener un buen horario, el poder pedir a la tienda para que el pedido este listo para recoger o en su defecto que me pudieran hacer un domicilio hasta la universidad serian las soluciones que veo para estas situaciones.|
-| 10 | **¿Con qué frecuencia ocurre esta situación?** |Depende del horario, pero bastante seguido.|
+Summary of the interview adjusted to the question format.
+| # | Question | Answer |
+|---|----------|--------|
+| 1 | **Can you describe a typical day when you needed to buy something at the university and didn’t have the time?** | Of course, almost every day it happens to me that because of my schedule I don’t have much time between classes, and due to my budget I usually don’t have lunch at places near the university. Therefore, to have lunch I have to go further away, and because of the lack of time I end up eating late after finishing my academic day. |
+| 2 | **Tell me about the last time you faced having to go buy something and it was inconvenient.** | Recently, I was comfortably in a classroom inside the university doing my academic activities, and I had to pause them in order to go have lunch. |
+| 3 | **What were you doing right before that situation happened?** | I was studying in a classroom with my computer and notebooks on the table. |
+| 4 | **How did you act or what steps did you take to handle the situation?** | I had to decide whether I wanted to keep up my work pace and endure a bit of hunger, or take a break of about 20–40 minutes to go buy food. |
+| 5 | **How did you feel during that experience?** | I felt annoyed because I had a very pleasant work rhythm, but I also didn’t want to hold off eating until I finished. |
+| 6 | **Who else was involved or influenced the situation?** | In this particular situation, no one, but it has happened to me with work groups or friends. They usually eat much earlier than I do, and I have to decide whether to leave my friends for a while to go eat, or, as with work groups, wait until the meeting is over before I can go have lunch. |
+| 7 | **Why do you think the situation happened that way?** | Because of my schedule, sometimes my mealtimes don’t align with others’, and the places I go to add extra time to the process of going to buy my lunch. |
+| 8 | **What result did you get and how did it affect you?** | The result is either missing out on spending time with my classmates or having to endure hunger while with my work group. |
+| 9 | **If you could change something at that moment, what would you have done differently?** | Since it’s not always easy to have a good schedule, being able to order from the store so the order is ready for pickup, or having the option of delivery to the university, are the solutions I see for these situations. |
+| 10 | **How often does this situation occur?** | It depends on the schedule, but quite often. |
