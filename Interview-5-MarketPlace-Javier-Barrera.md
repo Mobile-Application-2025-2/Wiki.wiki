@@ -1,7 +1,7 @@
 # Structure
 ### **Problem:** University marketplace
 ### **Interviewer:** Javier Barrera
-### **Interviewee:** The person wants to maintain their anonymity. But for practical purpouses we can call him JP.
+### **Interviewee:** JP (The person wants to mantain their anonymity)
 
 ---
 
