@@ -1,7 +1,7 @@
 # Aplicacion Subgrupo 1 (Flutter)
 |Nombre|Link|
 |---|---|
-|||
+|Invoice Ninja|https://github.com/invoiceninja/admin-portal.git|
 
 # Aplicacion Subgrupo 2 (Kotlin)
 |Nombre|Link|
