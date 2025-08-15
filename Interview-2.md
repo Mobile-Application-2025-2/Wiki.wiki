@@ -2,7 +2,9 @@
 
 Daniel Fuentes Ensuncho
 
-Daniel :Hello Danny, thank you very much for participating in this interview. The goal is to better understand your experience, needs, and also your situation regarding buying, selling, or exchanging products with entrepreneurs within the university community, as well as services.
+Daniel: Hello Danny, thank you very much for participating in this interview. In this moment you are being recorded, there is any problem or que can continue.
+Danny: its okay.
+Daniel: great, lets start. The goal is to better understand your experience, needs, and also your situation regarding buying, selling, or exchanging products with entrepreneurs within the university community, as well as services.
 More specifically, the problem is that in the university, aside from the academic materials you might need for your studies, there are also many other goods and services that students, professors, and even staff can offer. These can include food, snacks, keychains, handmade items, as well as services like tutoring, repairs, or simply selling useful things people might be looking for.
 
 Daniel: The issue is that many of these services and products are only found through individual Instagram accounts or just by knowing someone, but there isn’t really a centralized marketplace or card/catalog to browse. This creates problems, and some offers simply never reach those who might be interested. Most transactions currently happen via WhatsApp groups or sometimes through Instagram stories, which are completely disorganized, often unreliable, and limited in reach.
