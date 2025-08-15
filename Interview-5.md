@@ -1,3 +1,5 @@
+# Transcription translated for interview 5
+
 INTERVIEWER: I’m already recording, and you gave me consent to record, right?
 
 ANONYMOUS: Yeah, but not to share it.
