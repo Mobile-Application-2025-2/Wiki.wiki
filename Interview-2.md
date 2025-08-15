@@ -12,7 +12,6 @@ More specifically, the problem is that in the university, aside from the academi
 Daniel: The issue is that many of these services and products are only found through individual Instagram accounts or just by knowing someone, but there isn’t really a centralized marketplace or card/catalog to browse. This creates problems, and some offers simply never reach those who might be interested. Most transactions currently happen via WhatsApp groups or sometimes through Instagram stories, which are completely disorganized, often unreliable, and limited in reach.
 A solution could be a dedicated space or platform that connects everyone in one place.
 
-—
 Danny: No, it seems pretty cool to me, and I think it’s something necessary in a university because, in the end, we usually buy and sell among other students. So I think it’s a solution that is needed right now, especially with all the technology and resources we have today—it would be really useful.
 
 Daniel: Alright, let’s start with the questions. The first one I want to ask is: Can you describe how you usually buy or sell your products or services within the university?
