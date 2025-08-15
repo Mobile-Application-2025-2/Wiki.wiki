@@ -4,7 +4,7 @@
 ---
 
 ## Introducción
-Hola, gracias por participar en esta entrevista. El objetivo es entender tu experiencia, necesidades y contexto en relación con [problema y explicar problema].
+Hola, gracias por participar en esta entrevista. El objetivo es entender tu experiencia, necesidades y contexto en relación con tener las ganas o la necesidad de comprar algo cerca de la universidad, pero no tener el tiempo y la facilidad de ir hasta el lugar a hacer la compra.
 
 ## Preguntas y Justificación
 
