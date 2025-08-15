@@ -10,7 +10,7 @@ Hello, and thank you in advance for taking part in this interview. Our goal is t
 
 ---
 
-## Questions and Justification  
+### Summary
 
 | # | Question | Justification |
 |---|----------|---------------|
