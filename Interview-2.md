@@ -1,5 +1,5 @@
 # Summary
-[Video](url)
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/d_fuentese_uniandes_edu_co/EVMu8lrUB7tNr50NHAFlT2kBPelizTfz0V9ndY4EjN5XyQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=vaDKhD)
 
 # Transcription translated
 Daniel: Hello Danny, thank you very much for participating in this interview. In this moment you are being recorded, there is any problem or que can continue.
