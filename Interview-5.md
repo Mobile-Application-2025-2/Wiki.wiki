@@ -1,13 +1,12 @@
 # Transcription translated for interview 5
 
-INTERVIEWER: Great, let's get started. I want to understand your experience, needs, and situation when it comes to buying, selling, or exchanging products and services within the university community. We're talking about things beyond academic materials—like food, snacks, handmade items, tutoring, or repairs that students, professors, and staff can offer.
-
-INTERVIEWER: The challenge is that most of these offers are only found through personal Instagram accounts, WhatsApp groups, or word of mouth. There’s no centralized place to browse everything, which means many opportunities never reach interested people. A dedicated platform could connect everyone in one place and make these exchanges easier.
-
-
 INTERVIEWER: I’m already recording, and you gave me consent to record, right?
 
 ANONYMOUS: Yeah, but not to share it.
+
+INTERVIEWER: Great, let's get started. I want to understand your experience, needs, and situation when it comes to buying, selling, or exchanging products and services within the university community. We're talking about things beyond academic materials (like food, snacks, handmade items, tutoring, or repairs) that students, professors, and staff can offer.
+
+INTERVIEWER: The challenge is that most of these offers are only found through personal Instagram accounts, WhatsApp groups, or word of mouth. There’s no centralized place to browse everything, which means many opportunities never reach interested people. A dedicated platform could connect everyone in one place and make these exchanges easier.
 
 INTERVIEWER: Can you describe a situation where you sell or buy products or services within the university?
 
