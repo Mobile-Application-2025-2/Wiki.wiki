@@ -10,8 +10,8 @@ Hola, gracias por participar en esta entrevista. El objetivo es entender tu expe
 
 | # | Pregunta | Respuesta |
 |---|----------|---------------|
-| 1 | **¿Puedes describir un día típico en el que interactúas con [contexto del problema]?** | |
-| 2 | **Cuéntame sobre la última vez que enfrentaste [problema específico]** | |
+| 1 | **¿Puedes describir un día típico en el que necesitabas comprar algo en la universidad y no tenias el tiempo?** | |
+| 2 | **Cuéntame sobre la última vez que enfrentaste tener que ir a comprar algo y que se inconveniente** | |
 | 3 | **¿Qué estabas haciendo justo antes de que ocurriera esa situación?** | |
 | 4 | **¿Cómo actuaste o qué pasos seguiste para manejar la situación?** | |
 | 5 | **¿Cómo te sentiste durante esa experiencia?** ||
