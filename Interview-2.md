@@ -1,4 +1,7 @@
 # Transcription translated
+
+Daniel Fuentes Ensuncho
+
 Daniel :Hello Danny, thank you very much for participating in this interview. The goal is to better understand your experience, needs, and also your situation regarding buying, selling, or exchanging products with entrepreneurs within the university community, as well as services.
 More specifically, the problem is that in the university, aside from the academic materials you might need for your studies, there are also many other goods and services that students, professors, and even staff can offer. These can include food, snacks, keychains, handmade items, as well as services like tutoring, repairs, or simply selling useful things people might be looking for.
 
