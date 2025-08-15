@@ -3,7 +3,7 @@
 
 * Brodelivery: Brodelivery is a student-run campus food delivery app where fellow students bring meals from nearby restaurants directly to you anywhere on campus. It saves time between classes, ensures quick delivery by people who know the campus, and lets students earn money as couriers while helping their peers.
 
-* EncuentrosApp:At the University of Los Andes, diverse programs and a large student body make it hard to connect across the community. Institutional emails are overused and often irrelevant, while existing spaces and tools for student interaction are poorly used, leading to low engagement.
+* EncuentrosApp: At the University of Los Andes, diverse programs and a large student body make it hard to connect across the community. Institutional emails are overused and often irrelevant, while existing spaces and tools for student interaction are poorly used, leading to low engagement.
 
 * Academic Tracking for Students: Students need a clear, simple way to track semester performance and degree progress. Current tools like Excel, Orión calculators, and CAPP are scattered, tedious, or confusing—especially with curriculum changes. A unified app could centralize these features, save time, and provide personalized academic tracking.
 
