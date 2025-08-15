@@ -2,7 +2,7 @@
 
 INTERVIEWER: I’m already recording, and you gave me consent to record, right?
 
-ANONYMOUS: Yeah, but not to share it.
+ANONYMOUS: Yeah, but don't share the audio.
 
 INTERVIEWER: Great, let's get started. I want to understand your experience, needs, and situation when it comes to buying, selling, or exchanging products and services within the university community. We're talking about things beyond academic materials (like food, snacks, handmade items, tutoring, or repairs) that students, professors, and staff can offer.
 
