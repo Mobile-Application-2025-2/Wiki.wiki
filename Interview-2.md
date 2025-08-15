@@ -1,7 +1,7 @@
+# Summary
+
+
 # Transcription translated
-
-Daniel Fuentes Ensuncho
-
 Daniel: Hello Danny, thank you very much for participating in this interview. In this moment you are being recorded, there is any problem or que can continue.
 
 Danny: its okay.
