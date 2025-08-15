@@ -17,12 +17,12 @@
 * [Interview 6 Brodelivery Daniel Ortiz](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Interview-6-Brodelivery-Daniel-Ortiz)
 
 # Interview summary and audios/transcripts
-* [Interview 1](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-1)
-* [Interview 2](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-2)
-* [Interview 3](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-3)
-* [Interview 4](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-4)
-* [Interview 5](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-5)
-* [Interview 6](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-6)
+* [Interview 1 Brodelivery](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-1)
+* [Interview 2 MarketPlace](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-2)
+* [Interview 3 Academic Tracking for Students](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-3)
+* [Interview 4 EncuentrosApp](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-4)
+* [Interview 5 MarketPlace](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-5)
+* [Interview 6 Brodelivery](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-6)
 
 # Situations
 
