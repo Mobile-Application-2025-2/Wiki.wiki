@@ -1,22 +1,22 @@
-**Proyecto:** [Problema seleccionado]  
-**Entrevistador(a):** [Nombre]  
-**Entrevistado(a):** [Iniciales o nombre ficticio]  
+**Project:** [Selected problem]  
+**Interviewer:** [Name]  
+**Interviewee:** [Initials or fictitious name]  
 ---
 
-## Introducción
-Hola, gracias por participar en esta entrevista. El objetivo es entender tu experiencia, necesidades y contexto en relación con [problema y explicar problema].
+## Introduction
+Hello, thank you for participating in this interview. The goal is to understand your experience, needs, and context regarding [problem and explanation of the problem].
 
-## Preguntas y Justificación
+## Questions and Justification
 
-| # | Pregunta | Justificación |
+| # | Question | Justification |
 |---|----------|---------------|
-| 1 | **¿Puedes describir un día típico en el que interactúas con [contexto del problema]?** | Obtener una visión general de la rutina del usuario para identificar situaciones clave y contexto (base para *What* y *Who*). |
-| 2 | **Cuéntame sobre la última vez que enfrentaste [problema específico]** | Permite que el usuario relate un evento concreto, con detalles que faciliten identificar *What*, *How* y *Why*. |
-| 3 | **¿Qué estabas haciendo justo antes de que ocurriera esa situación?** | Entender el contexto previo y factores que desencadenan el problema (*Who* y *What*). |
-| 4 | **¿Cómo actuaste o qué pasos seguiste para manejar la situación?** | Profundizar en las acciones y comportamientos del usuario (*How*). |
-| 5 | **¿Cómo te sentiste durante esa experiencia?** | Recoger percepciones y emociones que expliquen motivaciones (*Why*). |
-| 6 | **¿Qué personas más estuvieron involucradas o influyeron en la situación?** | Identificar actores y sus roles, aportando al análisis de *Who*. |
-| 7 | **¿Por qué crees que la situación ocurrió de esa manera?** | Obtener hipótesis y creencias del usuario, útiles para validar o refutar supuestos (*Why*). |
-| 8 | **¿Qué resultado obtuviste y cómo te afectó?** | Capturar consecuencias y resultados, que permiten completar la secuencia de la situación (*How* y *Why*). |
-| 9 | **Si pudieras cambiar algo en ese momento, ¿qué habrías hecho diferente?** | Detectar necesidades insatisfechas y posibles áreas de mejora (*Why* y visión de solución). |
-| 10 | **¿Con qué frecuencia ocurre esta situación?** | Medir la recurrencia y relevancia del problema para priorizar (*What* y contexto). |
+| 1 | **Can you describe a typical day in which you interact with [problem context]?** | Gain an overview of the user's routine to identify key situations and context (basis for *What* and *Who*). |
+| 2 | **Tell me about the last time you faced [specific problem]** | Allows the user to recount a concrete event, with details that help identify *What*, *How*, and *Why*. |
+| 3 | **What were you doing just before that situation occurred?** | Understand the previous context and factors that trigger the problem (*Who* and *What*). |
+| 4 | **How did you act or what steps did you take to handle the situation?** | Delve into the user's actions and behaviors (*How*). |
+| 5 | **How did you feel during that experience?** | Gather perceptions and emotions that explain motivations (*Why*). |
+| 6 | **Who else was involved or influenced the situation?** | Identify actors and their roles, contributing to the *Who* analysis. |
+| 7 | **Why do you think the situation happened that way?** | Obtain the user's hypotheses and beliefs, useful to validate or refute assumptions (*Why*). |
+| 8 | **What outcome did you get and how did it affect you?** | Capture consequences and results that complete the sequence of the situation (*How* and *Why*). |
+| 9 | **If you could change something at that moment, what would you have done differently?** | Detect unmet needs and possible areas for improvement (*Why* and solution vision). |
+| 10 | **How often does this situation occur?** | Measure the recurrence and relevance of the problem to prioritize (*What* and context). |
