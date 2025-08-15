@@ -1,6 +1,6 @@
 # Summary
 
-# Audio/Transcription
+# Transcription translated
 
 María Paula: Hi Neva, thank you so much for meeting with me today. Before we start, I just want to let you know I’ll be recording this conversation so I can listen back later and make sure I don’t miss anything. Is that okay with you?
 
