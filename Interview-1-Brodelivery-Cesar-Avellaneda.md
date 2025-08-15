@@ -4,17 +4,29 @@
 ---
 
 C: Good afternoon, I’m Cesar Avellaneda and I’m here interviewing a student from the University of Los Andes, JA. Thank you for participating in this interview. The goal is to understand your experience, needs, and context regarding having the desire or need to buy something near the university but not having the time or convenience to go to the place to make the purchase. Before we start with the questions, I want to ask you if you agree to have this interview recorded.
+
 JA: Good afternoon, Cesar. Of course.
+
 C: Perfect. To start, I’d like to ask you: what is a normal day like in which you would need to buy something at the university but didn’t have enough time to do so?
+
 JA: Honestly, it happens to me almost every day. Almost always, due to my class schedule and the budget I manage, I don’t have enough time between classes to go have lunch. As you know, most restaurants near the university are a bit expensive, so I have to walk farther to find lunch at a more reasonable price. Unfortunately, my breaks are too short to go to those places and come back in time.
+
 C: I see. Can you tell me specifically about the last time this happened to you?
+
 JA: Recently, I was settled in a classroom with my computer, notebooks, and other study materials, when I realized I was starting to get a bit hungry. So, I had to decide whether to stop my work and go have lunch or to hold off on eating until I finished what I was doing.
+
 C: And how did that make you feel?
+
 JA: I felt annoyed because I was in a really good work rhythm, but I also didn’t want to resist the urge to eat until I was done.
+
 C: And does this affect anyone else?
+
 JA: In the particular situation I just mentioned, no. But it has happened that when I’m hanging out with my friends or working on a group project, they usually have lunch much earlier than I do, and I have to choose whether to step away for a while to go eat or in the case of group projects, I almost always have to wait until the meeting ends before I can go get lunch.
+
 C: And what would you have liked to change in that case?
+
 JA: Since it’s sometimes not easy to have a good schedule, being able to order from a store so the order is ready for pickup, or alternatively, having them deliver it to the university would be the solutions I see for these situations.
+
 
 Resumen de la entrevista ajustada al formato de preguntas.
 | # | Pregunta | Respuesta |
