@@ -1,6 +1,0 @@
-# [Interview 1](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-1)
-# [Interview 2](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-2)
-# [Interview 3](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-3)
-# [Interview 4](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-4)
-# [Interview 5](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-5)
-# [Interview 6](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-6)
