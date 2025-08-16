@@ -37,6 +37,9 @@
 
 # Journey Maps
 
+* [MarketPlace](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Journey-MarketPlace)
+* [Brodelivery](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Journey-Brodelivery)
+
 # Brainstorming
 * [Transcirpt and Audio](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Trancript-andd-Audio-of-BrainStorm)
 * [Summary](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Summary-Brainstorming)
