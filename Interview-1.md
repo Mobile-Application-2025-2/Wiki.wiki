@@ -9,9 +9,9 @@ C: Good afternoon, I’m Cesar Avellaneda and I’m here interviewing a student 
 
 JA: Good afternoon, Cesar. Of course.
 
-C: Perfect. To start, I’d like to ask you: what is a normal day like in which you would need to buy something at the university but didn’t have enough time to do so?
+C: Perfect. To start, I’d like to ask you: Have you ever experienced problems getting food or buying somthing else because a lack of time?
 
-JA: Honestly, it happens to me almost every day. Almost always, due to my class schedule and the budget I manage, I don’t have enough time between classes to go have lunch. As you know, most restaurants near the university are a bit expensive, so I have to walk farther to find lunch at a more reasonable price. Unfortunately, my breaks are too short to go to those places and come back in time.
+JA: Yes honestly, it happens to me almost every day. Almost always, due to my class schedule and the budget I manage, I don’t have enough time between classes to go have lunch. As you know, most restaurants near the university are a bit expensive, so I have to walk farther to find lunch at a more reasonable price. Unfortunately, my breaks are too short to go to those places and come back in time.
 
 C: I see. Can you tell me specifically about the last time this happened to you?
 
