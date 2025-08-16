@@ -7,7 +7,11 @@ María Paula: Hi Neva, thank you so much for meeting with me today. Before we st
 
 Neva: Yes, that’s totally fine.
 
-María Paula: Perfect, thank you. So, to get us started, I’d love to know—how do you currently keep track of your grades and your overall academic progress?
+María Paula: Perfect, thank you. So, just to give you a bit of context before we begin—the idea of this interview is to understand your experiences, your needs, and also the challenges you face when tracking your academic progress, both for this semester and for your overall degree. I’m really interested in hearing how you manage your grades, how you keep track of your progress in the curriculum, and whether or not you use the tools the university provides. All of this will help me identify areas where things could be improved and maybe even come up with better solutions.
+
+Neva: Got it.
+
+María Paula: Great. So, to get us started, I’d love to know—how do you currently keep track of your grades and your overall academic progress?
 
 Neva: Well, I mainly use an Excel sheet I created myself, with a separate tab for each subject. Every time I get a new grade, I enter it there and let the formulas calculate my average automatically. For my degree progress, I usually check CAPP, but honestly, it’s not always straightforward to read, so sometimes I’m left a bit unsure about what it really means.
 
