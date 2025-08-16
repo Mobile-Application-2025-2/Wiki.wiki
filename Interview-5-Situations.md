@@ -14,7 +14,7 @@
 |-------|------|------|------|
 | The interviewee buys food from outside the university almost every day. | They leave campus, go directly to a preferred place, buy quickly, and return. This has become a regular habit. | It’s part of their daily routine; food options outside may be better, tastier, or more varied than those inside campus. | The interviewee, food vendors outside the university, and sometimes classmates who join them. |
 
-## Situation 4: Using Vending Machines
+## Situation 4: Preferred Platform for Selling
 | What? | How? | Why? | Who? |
 |-------|------|------|------|
-| The interviewee buys from vending machines inside the university twice a week. | They approach the machine, make a quick selection, pay, and leave without interaction. | It’s fast, convenient, and requires minimal time, making it ideal when they have short breaks between classes. | The interviewee and the vending machine operator (indirectly). |
+| Choosing Instagram as the main platform for selling items in the university community. | Posting offers on Instagram, taking advantage of confession pages and high student engagement. | Instagram has the widest reach among students and is checked frequently. | The interviewee, potential buyers, Instagram page admins. |
