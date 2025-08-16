@@ -1,7 +1,7 @@
 # Structure
 ### **Proyect:** Academic Tracking for Students
 ### **Interviewer:** Maria Paula Estupiñan
-### **Interviewee:** NA
+### **Interviewee:** Neva Aguirre
 ---
 
 ### Introduction 
