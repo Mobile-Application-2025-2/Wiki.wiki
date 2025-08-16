@@ -1,6 +1,7 @@
 [ ## Interview Audio (Spanish) ](https://github.com/Mobile-Application-2025-2/Wiki/blob/main/Sprints/Sprint1/MS2/InterviewAudios/Interview6.m4a)
 
-[**Interview Summery**](https://github.com/user-attachments/files/21807075/Record.online-voice-recorder.com.mp3)
+[Intterview6_Summary.mp3](https://github.com/user-attachments/files/21807091/Intterview6_Summary.mp3)
+
 
 ***
 
