@@ -38,6 +38,6 @@
 # Journey Maps
 
 # Brainstorming
-[Transcirpt and Audio](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Trancript-andd-Audio-of-BrainStorm)
-[Summary]
+*[Transcirpt and Audio](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Trancript-andd-Audio-of-BrainStorm)
+*[Summary](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Summary-Brainstorming)
 # Solution prototype
