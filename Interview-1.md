@@ -43,3 +43,6 @@ Summary of the interview adjusted to the question format.
 | 8 | **What result did you get and how did it affect you?** | The result is either missing out on spending time with my classmates or having to endure hunger while with my work group. |
 | 9 | **If you could change something at that moment, what would you have done differently?** | Since it’s not always easy to have a good schedule, being able to order from the store so the order is ready for pickup, or having the option of delivery to the university, are the solutions I see for these situations. |
 | 10 | **How often does this situation occur?** | It depends on the schedule, but quite often. |
+
+Summary of the intervew:
+https://github.com/user-attachments/assets/98514778-4eed-4a9a-9b99-41caff43431b
