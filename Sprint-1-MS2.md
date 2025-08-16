@@ -24,7 +24,7 @@
 * [Interview 3 Academic Tracking for Students - Maria Paula Estupiñan](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-3)
 * [Interview 4 EncuentrosApp - Julian Rolon](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-4)
 * [Interview 5 MarketPlace - Javier Barrera](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-5)
-* [Interview 6 Brodelivery - Daniel Felipe Ortiz](https://github.com/Mobile-Application-2025-2/app/wiki/Interview-6)
+* [Interview 6 Brodelivery - Daniel Felipe Ortiz](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Interview-6-‐-Brodelivery-‐-Daniel-Felipe-Ortiz)
 
 # Situations
 
