@@ -12,7 +12,7 @@ Yes, no problem at all.
 
 **Daniel**
 Great, perfect. First of all, thank you very much for participating in this interview. The main goal is to ask you a few questions related to moving around campus to get products or food.
-For example, I don’t know if this has happened to you: you’re in bed, tired, and you want to eat a sandwich, but you feel too lazy to go and get it. Obviously, it would be ideal if someone could bring it to you.
+For example, I don’t know if this has happened to you: you’re in la Caneca, tired, and you want to eat a sandwich, but you feel too lazy to go and get it. Obviously, it would be ideal if someone could bring it to you.
 Or maybe, because of a bad class schedule or time slot, you end up with very long breaks in your day and don’t know what to do with them, but you would like to use that time to earn some money.
 Have you ever experienced any of these problems?
 
