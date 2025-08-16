@@ -44,3 +44,4 @@
 * [Transcript and Audio](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Trancript-andd-Audio-of-BrainStorm)
 * [Summary](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Summary-Brainstorming)
 # Solution prototype
+[**Presentation**](https://github.com/user-attachments/files/21807590/Prototype.pdf)
