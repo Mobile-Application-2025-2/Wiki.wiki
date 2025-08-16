@@ -1,4 +1,5 @@
 # Summary
+[Video](https://uniandes-my.sharepoint.com/:u:/g/personal/m_estupinanm_uniandes_edu_co/EWcZYect8a1PhQUk44pRUvUBjSAVbfSwb8oFPAPxpXo-ng?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=c64ffs)
 
 # Transcription translated
 
