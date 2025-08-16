@@ -1,14 +1,21 @@
 **Proyecto:** Brodelivery
+** Entrevistador:** Cesar Avellaneda
+** Entrevistado:** JA
+---
 
-| # | Pregunta |
-|---|----------|
-| 1 | **¿Puedes describir un día típico en el que necesitabas comprar algo en la universidad y no tenias el tiempo?** |
-| 2 | **Cuéntame sobre la última vez que enfrentaste tener que ir a comprar algo y que se inconveniente** |
-| 3 | **¿Qué estabas haciendo justo antes de que ocurriera esa situación?** |
-| 4 | **¿Cómo actuaste o qué pasos seguiste para manejar la situación?** |
-| 5 | **¿Cómo te sentiste durante esa experiencia?** |
-| 6 | **¿Qué personas más estuvieron involucradas o influyeron en la situación?** |
-| 7 | **¿Por qué crees que la situación ocurrió de esa manera?** |
-| 8 | **¿Qué resultado obtuviste y cómo te afectó?** |
-| 9 | **Si pudieras cambiar algo en ese momento, ¿Qué habrías hecho diferente?** |
-| 10 | **¿Con qué frecuencia ocurre esta situación?** |
+### Introduction
+Hello, thank you for participating in this interview.  
+The goal is to understand your experience, needs, and context regarding eating during short breaks and making productive use of long gaps between classes on campus.  
+
+Many students have tight schedules with very short breaks, making it difficult to buy and eat lunch in time. Others have long gaps in their timetable, which often feel unproductive or wasted. These situations may cause missed meals, fatigue, and frustration. A potential solution could involve on-campus delivery services that allow students to get food or other products without leaving their current location, while also providing opportunities for other students to earn money during their free time.
+
+---
+
+### Summary
+
+| # | Question | Justification |
+|---|----------|---------------|
+| 1 | **Have you ever experienced problems getting food or using your breaks productively at the university?** | Identify whether the interviewee relates to the problem and gather initial examples (*What* and *Who*). |
+| 2 | **When was the last time this happened to you?** | Pinpoint a recent, concrete example to make the problem more tangible (*What* and *When*). |
+| 3 | **Does this happen frequently?** | Determine the recurrence and severity of the problem (*What* and context). |
+| 4 | **What do you currently do to solve this problem?** | Understand coping strategies and current alternatives (*How*). |
