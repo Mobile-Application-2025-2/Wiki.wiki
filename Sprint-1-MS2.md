@@ -45,3 +45,5 @@
 * [Summary](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Summary-Brainstorming)
 # Solution prototype
 [**Presentation**](https://github.com/user-attachments/files/21807590/Prototype.pdf)
+[**Video Presentation**](https://github.com/Mobile-Application-2025-2/Wiki/blob/main/Sprints/Sprint1/MS2/Prototype%20Video.mp4)
+
