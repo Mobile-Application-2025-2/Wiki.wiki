@@ -45,4 +45,4 @@ Summary of the interview adjusted to the question format.
 | 10 | **How often does this situation occur?** | It depends on the schedule, but quite often. |
 
 Summary of the intervew:
-https://github.com/user-attachments/assets/98514778-4eed-4a9a-9b99-41caff43431b
+[Grabación.mp3](https://github.com/user-attachments/files/21807617/Grabacion.mp3)
