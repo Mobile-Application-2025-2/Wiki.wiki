@@ -1,23 +1,23 @@
 # Situation 1
-### Tener que ausentarse para poder comprar algo.
+### Having to leave in order to buy something.
 | What? | How? | Why? | Who? |
 |-------|------|------|------|
-| Tiene que ausentarse de situaciones sociales o de trabajo para poder ir a comprar algo | Decide ir a comprar lo que tiene que comprar a pesar de perderse la reunión. | No hay una manera de hacer las compras y que le lleguen hasta adentro de la universidad | El entrevistado, un estudiante.|
+| Has to leave social or work situations in order to go buy something | Decides to go buy what needs to be bought even if it means missing the meeting | There is no way to make purchases and have them delivered inside the university | The interviewee, a student. |
 
 # Situation 2
-### Tener que aguantarse la necesidad por no poder ausentarse.
+### Having to endure the need because they cannot leave.
 | What? | How? | Why? | Who? |
 |-------|------|------|------|
-| La situación no permite que la persona pueda ir a comprar lo que tiene que comprar y tiene que suprimir esa necesidad | Aguanta el dolor o la decepción de no poder suplir su necesidad porque la situación no lo permite | No hay una manera de hacer las compras y que le lleguen hasta adentro de la universidad |El entrevistado, un estudiante.|
+| The situation does not allow the person to go buy what they need, so they have to suppress that need | Endures the pain or disappointment of not being able to meet their need because the situation does not allow it | There is no way to make purchases and have them delivered inside the university | The interviewee, a student. |
 
 # Situation 3
-### Tiene incomodidades para suplir su necesidad.
+### Experiences discomfort when trying to meet their need.
 | What? | How? | Why? | Who? |
 |-------|------|------|------|
-| El entrevistado tiene que almorzar mas tarde o comer en restaurantes a punto de cerrar porque el tiempo no le alcanza para poder ir hasta un restaurante en la hora comercial | Debido a la falta de disponibilidad (tiempo/recursos) el entrevistado no tiene la facilidad de poder aprovechar los cortos descansos que tiene para almorzar y tiene que almorzar mas tarde cuando esta libre de responsabilidades| Los restaurantes con menos costo están muy lejos de la universidad lo que imposibilita el poder almorzar en ellos durante un receso corto entre clases | El entrevistado, un estudiante.|
+| The interviewee has to eat lunch later or at restaurants about to close because they don’t have enough time to go during regular lunch hours | Due to lack of availability (time/resources), the interviewee cannot take advantage of short breaks to have lunch and instead has to eat later when free of responsibilities | The lower-cost restaurants are far from the university, making it impossible to have lunch there during a short break between classes | The interviewee, a student. |
 
 # Situation 4
-### Tiene que sacrificar economía para poder almorzar.
+### Has to sacrifice money in order to have lunch.
 | What? | How? | Why? | Who? |
 |-------|------|------|------|
-| El entrevistado se ve obligado en ocasiones a sacrificar mas de su patrimonio para poder comer cerca a la universidad y que le alcance el tiempo | Toma la decisión de gastar mas dinero a cambio de no tener que moverse tan lejos de la universidad para que le alcance el tiempo en sus descansos entre clases| Los restaurantes con menos costo están muy lejos de la universidad lo que imposibilita el poder almorzar en ellos durante un receso corto entre clases | El entrevistado, un estudiante.|
+| The interviewee is sometimes forced to sacrifice more of their budget in order to eat near the university and have enough time | Chooses to spend more money instead of moving far from the university, so that the time during breaks between classes is enough | The lower-cost restaurants are far from the university, making it impossible to have lunch there during a short break between classes | The interviewee, a student. |
