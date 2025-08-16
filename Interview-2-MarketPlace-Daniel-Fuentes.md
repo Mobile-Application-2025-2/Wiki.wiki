@@ -1,7 +1,7 @@
 # Structure
 ### **Problem:** University marketplace / bartering app  
 ### **Interviewer:** Daniel Fuentes  
-### **Interviewee:** DM  
+### **Interviewee:** Danny Muñoz  
 ---
 
 ### Introduction
