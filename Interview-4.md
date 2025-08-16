@@ -52,3 +52,6 @@ At the start of this interview, Samuel agreed that our conversation could be rec
 **Samuel:** Pretty often. At least once or twice a semester I think about doing something with a bigger mix of people, but I drop it because it’s too much work to organize.
 
 # Sumary #
+
+https://github.com/user-attachments/assets/55e42a88-48b4-410a-814e-d036f9d0bd8c
+
