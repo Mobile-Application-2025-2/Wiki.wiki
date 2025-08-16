@@ -53,5 +53,9 @@ At the start of this interview, Samuel agreed that our conversation could be rec
 
 # Sumary #
 
-https://github.com/user-attachments/assets/55e42a88-48b4-410a-814e-d036f9d0bd8c
+https://github.com/user-attachments/assets/d8121bb8-6ea2-4be5-976c-983aec4d67db
+
+
+
+
 
