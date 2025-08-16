@@ -1,3 +1,7 @@
+[**Audio**](https://github.com/Mobile-Application-2025-2/Wiki/blob/main/Sprints/Sprint1/MS2/Brainstorming.mp3)
+
+## Transcript
+
 **Daniel Fuentes**
 I would like the Marketplace to include the option for people to buy or sell their university resources or supplies that they no longer use or need for the semester. In addition, I would like people to also be able to offer their tutoring services.
 
