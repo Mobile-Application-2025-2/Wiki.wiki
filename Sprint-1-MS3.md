@@ -1,1 +1,1 @@
-hola
+[**Empathy Maps**](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Empathy-Maps)
