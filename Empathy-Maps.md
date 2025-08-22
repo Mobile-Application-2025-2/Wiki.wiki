@@ -6,3 +6,7 @@
 
 ## 3. Empathy Map - Ramon
 <img width="715" height="899" alt="image" src="https://github.com/user-attachments/assets/9a137eb0-ab59-4ca6-a59b-dd2bf0aed69b" />
+
+## 4. Empathy Map - JA
+<img width="683" height="953" alt="image" src="https://github.com/user-attachments/assets/32020ba4-af40-4829-850c-a67b83612d8b" />
+
