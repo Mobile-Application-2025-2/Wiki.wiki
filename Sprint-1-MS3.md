@@ -1,4 +1,4 @@
-# Detailed brainstorming process
+# Brainstorming Process
 [Detailed brainstorm](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Detailed-Brainstorm)
 
 # Decision process
