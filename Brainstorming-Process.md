@@ -55,4 +55,4 @@ By combining marketplace features with an internal delivery service, the solutio
 
 ---
 
-### **Evidence - Audio of Ideas and the Transcript**
+[### **Evidence - Audio of Ideas and the Transcript**](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Trancript-andd-Audio-of-BrainStorm)
