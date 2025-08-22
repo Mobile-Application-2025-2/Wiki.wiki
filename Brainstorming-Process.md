@@ -1,5 +1,5 @@
 ### **Brainstorming Process**
-The brainstorming session was conducted with all team members present, following the guidelines learned in class.  
+The brainstorming session was conducted with all team members present, following the guidelines learned in class. 
 We based the discussion on the findings from the interviews, journey maps, and identified situations, focusing on two main problems:
 1. Difficulty in buying/selling useful academic resources and accessing tutoring services within the university.
 2. Lack of efficient solutions for short breaks and unproductive long gaps between classes.
@@ -10,6 +10,8 @@ The session was carried out as follows:
 3. **Building on others’ ideas:** Suggestions were expanded or combined when possible, to create more complete solutions.
 4. **Documentation:** Every idea was recorded in detail to ensure no proposal was lost, even if it needed refinement later.
 5. **Initial grouping:** We grouped similar ideas into categories such as *Marketplace features*, *Delivery services*, *User verification*, and *Payment & communication systems*.
+
+We applied divergent thinking to generate as many ideas as possible without judgment, followed by convergence techniques such as grouping by affinity and discussion to refine the list.
 
 ---
 
