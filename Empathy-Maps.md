@@ -1,5 +1,5 @@
 ## 1. Empathy Map - Sofia
-<img width="775" height="932" alt="image" src="https://github.com/user-attachments/assets/7b062f97-729d-4d98-acc7-880373b05189" />
+<img width="820" height="1080" alt="image" src="https://github.com/user-attachments/assets/98540c04-0a5f-44d6-bc83-6e275f1360c6" />
 
 ## 2. Empathy Map - Daniel
 <img width="884" height="1169" alt="image" src="https://github.com/user-attachments/assets/002dd44a-3e51-4feb-ac33-d4c34c70754b" />
