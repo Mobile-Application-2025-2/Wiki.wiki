@@ -1,5 +1,3 @@
-## Brainstorming Process (C2) and Derived Solutions
-
 ### **Brainstorming Process**
 The brainstorming session was conducted with all team members present, following the guidelines learned in class.  
 We based the discussion on the findings from the interviews, journey maps, and identified situations, focusing on two main problems:
@@ -54,3 +52,7 @@ These solutions directly address the needs identified in the interviews:
 - The need for a safe, organized, and university-specific buying/selling platform.
 
 By combining marketplace features with an internal delivery service, the solution maximizes convenience for buyers while creating income opportunities for other students.
+
+---
+
+### **Evidence - Audio of Ideas and the Transcript**
