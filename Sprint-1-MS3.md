@@ -23,4 +23,4 @@ The platform also includes useful features like:
 - Profiles for sellers with their information and services.
 - A FAQ section to answer common questions.
 
-In general, this solution organizes everything in one place, saves time, and creates a trusted environment where the university community can easily buy, sell, or exchange goods and services.
+In general, this solution **organizes everything in one place, saves time, and creates a trusted environment where the university community can easily buy, sell, or exchange goods and services**.
