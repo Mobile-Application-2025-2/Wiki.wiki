@@ -3,4 +3,4 @@
 
 
 ## 2. Empathy map. Mario Martinez - client/buyer
-![alt](https://ibb.co/C5n1dSSJ)
+[text](https://github.com/user-attachments/assets/089023b1-3bce-4f5a-9af0-d70c3070b57d)
