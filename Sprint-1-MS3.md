@@ -1,7 +1,7 @@
 # Brainstorming Process
-[Detailed brainstorm](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Detailed-Brainstorm)
+[Brainstorming Process](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Brainstorming-Process)
 
-# Decision process
+# Decision Process
 [Process](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Decision-Process)
 
 # Empathy Maps
