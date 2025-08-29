@@ -2,7 +2,7 @@
 
 # Analytic Persona
 
-[Persona](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Sprint-1-MS4/analytic_persona)
+[Persona](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Sprint-1-MS4/analytic-persona)
 
 # Problems-Alternative-Solutions
 
@@ -10,12 +10,12 @@
 
 # Context Canvas
 
-[Canvas](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Sprint-1-MS4/context_canvas)
+[Canvas](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Sprint-1-MS4/context-canvas)
 
 # Business questions
 
-[Questions](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Sprint-1-MS4/business_questions)
+[Questions](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Sprint-1-MS4/business-questions)
 
 # VD Map
 
-[Map](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Sprint-1-MS4/VD_MAP)
+[Map](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Sprint-1-MS4/VD-MAP)
