@@ -1,5 +1,7 @@
 # Problem and solution
 
+problema y solucion jiji
+
 # Analytic Persona
 
 [Persona](https://github.com/Mobile-Application-2025-2/Wiki/wiki/analytic-persona)
