@@ -1,4 +1,4 @@
-# Problem and solution
+## Problem and Solution
 
 The problem is that students, teachers, and staff at the university have many products and services to offer (like food, snacks, tutoring, repairs, or handmade items), but these are usually shared only on Instagram, WhatsApp, or by word of mouth. This makes it disorganized, hard to find, and many offers never reach the right people.
 
