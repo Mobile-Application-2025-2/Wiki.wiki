@@ -13,22 +13,22 @@ The platform also includes useful features like:
 
 In general, this solution organizes everything in one place, saves time, and creates a trusted environment where the university community can easily buy, sell, or exchange goods and services.
 
-# Analytic Persona
+## Analytic Persona
 
 [Persona](https://github.com/Mobile-Application-2025-2/Wiki/wiki/analytic-persona)
 
-# Problems-Alternative-Solutions
+## Problems-Alternative-Solutions
 
 [PAS](https://github.com/Mobile-Application-2025-2/Wiki/wiki/pas)
 
-# Context Canvas
+## Context Canvas
 
 [Canvas](https://github.com/Mobile-Application-2025-2/Wiki/wiki/context-canvas)
 
-# Business Questions
+## Business Questions
 
 [Questions](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Business-Questions-–-Sprint-1)
 
-# VD Map
+## VD Map
 
 [Map](https://github.com/Mobile-Application-2025-2/Wiki/wiki/VD-MAP)
