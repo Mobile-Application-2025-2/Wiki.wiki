@@ -24,7 +24,7 @@ They are organized according to the required types specified in the assignment.
 ---
 
 ## **Type 4 – Benefits from Data (1 question)**
-9. **Which hours and days concentrate the highest food delivery demand, and could we sell this data to cafeterias or nearby restaurants?**
+9. **Which hours and days concentrate the highest food delivery demand, and could we sell this data to cafeterias, nearby restaurants or food ventures?**
 
 ---
 
