@@ -1,5 +1,3 @@
-# Business Questions – Sprint 1
-
 Below are the selected business questions for our project.  
 They are organized according to the required types specified in the assignment.
 
