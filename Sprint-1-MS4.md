@@ -19,7 +19,7 @@ In general, this solution organizes everything in one place, saves time, and cre
 
 ## Problems-Alternative-Solutions
 
-[PAS](https://github.com/Mobile-Application-2025-2/Wiki/wiki/pas)
+[PAS](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Problems–Alternatives–Solutions-(PAS))
 
 ## Context Canvas
 
