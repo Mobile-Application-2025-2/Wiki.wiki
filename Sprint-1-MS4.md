@@ -25,9 +25,9 @@ In general, this solution organizes everything in one place, saves time, and cre
 
 [Canvas](https://github.com/Mobile-Application-2025-2/Wiki/wiki/context-canvas)
 
-# Business questions
+# Business Questions
 
-[Questions](https://github.com/Mobile-Application-2025-2/Wiki/wiki/business-questions)
+[Questions](https://github.com/Mobile-Application-2025-2/Wiki/wiki/Business-Questions-–-Sprint-1)
 
 # VD Map
 
