@@ -14,8 +14,12 @@ This platform will also give the opportunity to its users of ordering a delibery
 # Revenue Model:
 
 Take a cut from each sell made from the marketplace and each delivery as referal.
+
 # Value Proposal:
 
+1. Is an unified platform rather than a lot of groups in whatsapp.
+2. Delivery system which benefits the curier, the person who orders and the business.
+3. Institucional login to ensure security and trasability on purchases/deliveries.
 
 # PAS:
 
