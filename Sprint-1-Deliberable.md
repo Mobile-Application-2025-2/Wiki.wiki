@@ -86,14 +86,14 @@ They are organized according to the required types specified in the assignment.
 
 ## **Type 2 – Direct User Experience Improvement (4 questions)**
 3. **For students with a 10-minute break, what are the most frequently requested food or products that can realistically be delivered on time?**  
-4. **How many days has it been since a user last placed an order, and when should we remind them with a personalized notification?**  
+4. **How many days typically pass since a user’s last order, and what patterns help determine the optimal timing for personalized reminders?**  
 5. **At what times of the day do students most frequently request delivery of snacks, meals, or supplies?**  
 6. **How long do users typically wait for a courier to accept their order, and how does this affect their likelihood of completing the purchase?**
 
 ---
 
 ## **Type 3 – Features Analysis (4 questions)**
-7. **Which payment methods (e.g., bank transfer, Nequi, university card) are least used, and should we keep supporting them?**  
+7. **Which payment methods (e.g., bank transfer, Nequi, university card) are least used, and what insights does this provide about which options to prioritize or phase out?**  
 8. **Which “favor” services (e.g., bringing snacks, making lines, picking up items) are most requested, and which are rarely used?**  
 9. **How frequently do students use the ratings and reviews feature to evaluate sellers or couriers, and what patterns in usage reveal about trust in the platform?**
 10. **How often do students use the “group purchase” option, and what does this reveal about its relevance and potential improvements?**
