@@ -108,7 +108,7 @@ They are organized according to the required types specified in the assignment.
 
 ## **Type 5 – Mixed (2 question)**
 13. **Where in the app do students spend the most time browsing (marketplace, delivery, or tutoring sections), and what opportunities does this open for prioritizing ads or new features?**
-14. **Where in the app do students spend the most time browsing (marketplace, delivery, or tutoring sections), and what opportunities does this open for prioritizing ads or new features?**
+14. **Which products have the highest repeat purchase rate, and what insights can this provide for creating new marketplace categories and improving personalized recommendations?**
 
 
 # VD Map:
