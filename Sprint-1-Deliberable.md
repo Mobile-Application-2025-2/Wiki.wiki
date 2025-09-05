@@ -13,7 +13,17 @@ This platform will also give the opportunity to its users of ordering a delibery
 
 # Revenue Model:
 
-Take a cut from each sell made from the marketplace and each delivery as referal.
+* Transaction Fee (Micro-commission model)
+
+Small commission (e.g., 5–8%) on every successful sale or delivery.
+
+Low enough not to discourage use, but scalable as volume grows.
+
+* Delivery Fee Sharing
+
+Flat delivery fee paid by buyers (e.g., $0.50–$1 per delivery).
+
+Split between Unimarket (platform upkeep) and the student courier (main incentive).
 
 # Value Proposal:
 
