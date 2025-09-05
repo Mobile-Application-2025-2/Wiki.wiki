@@ -17,9 +17,19 @@ Take a cut from each sell made from the marketplace and each delivery as referal
 
 # Value Proposal:
 
-1. Is an unified platform rather than a lot of groups in whatsapp.
-2. Delivery system which benefits the curier, the person who orders and the business.
-3. Institucional login to ensure security and trasability on purchases/deliveries.
+Unimarket is a secure, campus-exclusive marketplace designed for students, teachers, and staff who need a faster, safer, and more organized way to buy, sell, or deliver products and services within the university.
+
+We solve the pain of disorganized offers scattered across WhatsApp and Instagram, long waiting times, and lack of trust in unknown sellers. With Unimarket, every user registers with their institutional login, ensuring reliability and traceability.
+
+Unlike external delivery apps or informal groups, Unimarket provides a unified platform that combines:
+
+- A centralized marketplace with filters and search tools to easily find products and services.
+
+- An integrated chat and delivery system that connects buyers, sellers, and couriers directly.
+
+- A student-to-student delivery model, where classmates act as couriers, ensuring faster and cheaper deliveries inside campus, while giving students the chance to earn extra money during breaks.
+
+This unique combination makes Unimarket the most efficient, affordable, and trustworthy solution, turning delivery into a mutual benefit system where buyers save time, sellers expand their reach, and couriers gain income—something no other alternative provides within the university.
 
 # PAS:
 
