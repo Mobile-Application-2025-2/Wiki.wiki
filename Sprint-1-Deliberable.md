@@ -4,25 +4,25 @@ Marketplace: Universities waste course materials that are costly to buy new and 
 
 Brodelivery: A student-run campus food delivery app where fellow students bring meals from nearby restaurants directly to you anywhere on campus. It saves time between classes, ensures quick delivery by people who know the campus, and lets students earn money as couriers while helping their peers.
 
-Solution:
-Revenue Model:
-Value Proposal:
+# Solution:
+# Revenue Model:
+# Value Proposal:
 
 
-PAS:
+# PAS:
 
-Context Canvas:
+# Context Canvas:
 
-Personas:
+# Personas:
 
-Empathy Maps:
+# Empathy Maps:
 
-Business Questions:
+# Business Questions:
 
-VD Map:
+# VD Map:
 
-Functional Scenarios:
+# Functional Scenarios:
 
-Quality Scenarios:
+# Quality Scenarios:
 
-Ethics Video:
+# Ethics Video:
