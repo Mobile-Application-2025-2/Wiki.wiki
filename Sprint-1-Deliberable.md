@@ -23,7 +23,26 @@ Take a cut from each sell made from the marketplace and each delivery as referal
 
 # PAS:
 
+
+| **Problem** | **Alternative(s)** | **Solution** |
+|-------------|---------------------|---------------|
+| Lack of a centralized space to buy or sell at the university, which makes transactions scattered across WhatsApp and Instagram. | Keep using WhatsApp groups or Instagram pages to post offers. | Create *Unimarket*: one exclusive marketplace with institutional login. |
+| Difficulty in coordinating sales or meetups, which causes delays and frustration. | Rely on word of mouth or try to arrange meetings informally. | Add integrated chat and delivery/meetup scheduling inside the app. |
+| Lack of trust in sellers or buyers without references, which generates insecurity. | Ask friends for recommendations or avoid unknown sellers. | Implement a ratings and reviews system for reliability. |
+| Offers are only visible when passing by stands or following Instagram, which limits reach. | Continue depending on Instagram stories and physical stands. | Centralized app that lists products and services with filters. |
+| Long lines and waiting times at food stands result in wasted time. | Wait in line or ask a friend to hold a place. | Delivery or pick-up system managed inside the app. |
+| Purchases are limited to external shops (Mono, Toro), which is costly and time-consuming. | Keep going outside campus to buy from stores. | Promote cheaper, nearby university sellers via the app. |
+| Students with short breaks often skip meals because of lack of time. | Buy snacks from vending machines or postpone meals. | Enable quick food delivery by other students directly to classrooms. |
+| Long idle breaks make students feel they are wasting time. | Hang out in common areas or study alone. | Allow students to become delivery workers to earn money in free time. |
+| Food delivery from outside services (Rappi, etc.) is too slow and expensive. | Use Rappi or Uber Eats despite long waiting times. | Internal campus delivery, cheaper and faster. |
+| Students cannot get affordable lunch due to short breaks and distance. | Walk far to cheaper restaurants or eat late. | In-campus delivery of affordable options from nearby stores. |
+| Leaving group study or work sessions interrupts productivity. | Rotate group members to go out and buy food. | Pickup or delivery system synced with class and work schedules. |
+| Restaurants outside the university are costly and require too much time. | Keep buying expensive options near campus. | Deliver low-cost food alternatives to students inside the university. |
+
+
 # Context Canvas:
+
+![Context canvas](https://github.com/user-attachments/assets/bf09ae7c-eee8-4fd1-bd71-7b448a324210)
 
 # Personas:
 
