@@ -1,11 +1,11 @@
 # Descriptions
-* Problem:
+##Problem:
 
 Marketplace: The problem is that students, teachers, and staff at the university have many products and services to offer (like food, snacks, tutoring, repairs, or handmade items), but these are usually shared only on Instagram, WhatsApp, or by word of mouth. This makes it disorganized, hard to find, and many offers never reach the right people.
 
 Delivery: There are two types of problems in here, the person who has no time and wants to get things delivered to him whithin campus and the person who has too much spare time and wants to do deliveries in order to get some extra money in this breaks.
 
-* Solution:
+##Solution:
 
 Our solution is to create a single online marketplace, called Unimarket, that is only for the university community. Users can register with their institutional email, which makes it safe and private. Inside the app, people can browse products and services, search by filters or hashtags, and contact sellers directly through a chat.
 
