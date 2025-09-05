@@ -1,10 +1,14 @@
-# Problem:
+# Descriptions
+* Problem:
 
-Marketplace: Universities waste course materials that are costly to buy new and hard to find second-hand. Existing marketplaces lack course-specific focus, and social media groups are disorganized and unreliable.
+Marketplace: The problem is that students, teachers, and staff at the university have many products and services to offer (like food, snacks, tutoring, repairs, or handmade items), but these are usually shared only on Instagram, WhatsApp, or by word of mouth. This makes it disorganized, hard to find, and many offers never reach the right people.
 
-Brodelivery: A student-run campus food delivery app where fellow students bring meals from nearby restaurants directly to you anywhere on campus. It saves time between classes, ensures quick delivery by people who know the campus, and lets students earn money as couriers while helping their peers.
+Delivery: There are two types of problems in here, the person who has no time and wants to get things delivered to him whithin campus and the person who has too much spare time and wants to do deliveries in order to get some extra money in this breaks.
 
-# Solution:
+* Solution:
+Our solution is to create a single online marketplace, called Unimarket, that is only for the university community. Users can register with their institutional email, which makes it safe and private. Inside the app, people can browse products and services, search by filters or hashtags, and contact sellers directly through a chat.
+This platform will also give the opportunity to its users of ordering a delibery from the stores and have it anywhere in campus, because the curier will also be a fellow member of the university, probably another student with some spare time who wants to make some money.
+
 # Revenue Model:
 # Value Proposal:
 
