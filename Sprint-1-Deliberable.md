@@ -25,6 +25,12 @@ Flat delivery fee paid by buyers (e.g., $0.50–$1 per delivery).
 
 Split between Unimarket (platform upkeep) and the student courier (main incentive).
 
+* Advertising / Featured Listings
+
+Optional in-app banners or “promoted posts” for local stores or student entrepreneurs who want extra visibility.
+
+Ads restricted to university-relevant products/services to keep the ecosystem clean.
+
 # Value Proposal:
 
 Unimarket is a secure, campus-exclusive marketplace designed for students, teachers, and staff who need a faster, safer, and more organized way to buy, sell, or deliver products and services within the university.
