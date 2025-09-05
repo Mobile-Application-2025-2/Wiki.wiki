@@ -131,6 +131,38 @@ They are organized according to the required types specified in the assignment.
 
 # Functional Scenarios:
 
+| **ID** | **User Action** | **System Response** | **Execution Context** |
+|--------|-----------------|---------------------|-----------------------|
+| FS-01 | The user enters their institutional email, receives a code, and inputs it to validate the account. | The system validates the domain, verifies the code, creates the account, and shows the onboarding. | Mobile (Android/iOS), stable connection (Wi-Fi/data), first-time login. |
+| FS-02 | The user enables seller mode and adds store name, description, categories, and delivery methods. | The system saves the profile, validates required fields, and publishes the profile in searches. | Mobile, logged-in session, notifications enabled. |
+| FS-03 | The seller creates a product with photos, price, tags, and availability. | The system standardizes images, indexes tags, checks policies, and publishes the item in the feed. | Mobile, camera/gallery available, stable connection. |
+| FS-04 | The user searches for “snacks” and applies filters (price, availability, delivery today). | The system returns relevant results, shows active filters, and suggests refinements. | Mobile, GPS optional for campus, variable connection. |
+| FS-05 | The user opens a product page and checks seller ratings and comments. | The system loads details, shows ratings/volume, and displays delivery policies. | Mobile, logged-in or guest session, intermittent connection tolerated. |
+| FS-06 | The user starts a chat with the seller to ask about availability. | The system creates a chat thread, encrypts messages, notifies the seller, and shows status. | Mobile, notifications enabled, background connectivity. |
+| FS-07 | The user adds a product to the cart and chooses pickup or Brodelivery. | The system updates the cart, calculates costs, estimates times, and asks for confirmation. | Mobile, logged-in session, pricing rules applied. |
+| FS-08 | The user selects a payment method and confirms the order. | The system tokenizes payment, authorizes the transaction, generates the order, and updates inventory. | Mobile, secure connection (TLS), payment gateway available. |
+| FS-09 | The buyer confirms Brodelivery; available runners see the order and one accepts it. | The system matches a runner, notifies them, and updates tracking for the buyer. | Mobile (buyer, seller, runner), GPS active for runner, mobile data. |
+| FS-10 | The runner delivers the order and the buyer confirms reception. | The system closes the order, releases payment, requests feedback, and issues receipt. | On-campus, GPS optional, low connectivity tolerated with sync. |
+| FS-11 | The buyer rates the product, seller, and runner; may also report issues. | The system records ratings, updates reputations, creates a support ticket if needed. | Mobile, logged-in session, community policies active. |
+| FS-12 | The seller pauses availability or updates stock/prices. | The system updates item status, reindexes searches, and syncs changes with affected carts. | Mobile, seller session, variable connectivity (local save + sync). |
+
+
 # Quality Scenarios:
+
+| **ID** | **Scenario Name** | **Quality Attributes** | **App Status & Context** | **Context Change** | **System Reaction** |
+|--------|-------------------|-------------------------|---------------------------|---------------------|----------------------|
+| QS-01 | Secure Login | Security, Reliability | User logs in with institutional email | Invalid or malicious input | Reject login, show error, and log the attempt |
+| QS-02 | Reliable Chat Delivery | Reliability, Usability | User sends a message in chat | Network interruption | Queue and resend message once connection is restored |
+| QS-03 | Fast Search Results | Performance, Efficiency | User applies multiple filters in search | Large database with many results | Return results in < 2s with optimized queries |
+| QS-04 | Consistent Payment | Security, Reliability | Buyer confirms payment | Payment gateway downtime | Retry request, show fallback option, notify user |
+| QS-05 | Scalable Listings | Scalability, Availability | Many sellers post items simultaneously | High server load | Auto-scale resources to maintain response time |
+| QS-06 | Robust Notifications | Reliability, Usability | Buyer receives order status updates | Device offline | Queue notification and deliver once device reconnects |
+| QS-07 | Accurate Tracking | Accuracy, Reliability | Runner shares GPS location | GPS signal lost | Show last known location and update when available |
+| QS-08 | Smooth Image Upload | Performance, Usability | Seller uploads product photos | Weak connection | Compress images, allow background upload with retry |
+| QS-09 | Data Privacy | Security, Privacy | User views seller/buyer profile | Unauthorized access attempt | Restrict sensitive info and enforce permissions |
+| QS-10 | High Availability | Availability, Reliability | Peak usage during lunch hours | Traffic spike | Load balance requests to keep system uptime ≥ 99% |
+| QS-11 | Quick Recovery | Reliability, Maintainability | System handles multiple concurrent orders | Service crash | Recover automatically, rollback transactions, alert support |
+| QS-12 | Consistent Reviews | Integrity, Reliability | Buyer submits rating and comment | Duplicate or spam attempt | Validate input, prevent duplicates, flag suspicious behavior |
+
 
 # Ethics Video:
