@@ -19,14 +19,14 @@ They are organized according to the required types specified in the assignment.
 ## **Type 3 – Features Analysis (3 questions)**
 6. **Which payment methods (e.g., bank transfer, Nequi, university card) are least used, and should we keep supporting them?**  
 7. **Which “favor” services (e.g., bringing snacks, making lines, picking up items) are most requested, and which are rarely used?**  
-8. **How frequently do students use the ratings and reviews feature to evaluate sellers or couriers, and should it be redesigned to improve trust?**
+8. **How frequently do students use the ratings and reviews feature to evaluate sellers or couriers, and what patterns in usage reveal about trust in the platform?**
 
 ---
 
 ## **Type 4 – Benefits from Data (1 question)**
-9. **Which hours and days concentrate the highest food delivery demand, and could we sell this data to cafeterias, nearby restaurants or food ventures?**
+9. **Which hours and days concentrate the highest food delivery demand, and how could this information be valuable for cafeterias, nearby restaurants, or food ventures?**
 
 ---
 
 ## **Type 5 – Mixed (1 question)**
-10. **Where in the app do students spend the most time browsing (marketplace, delivery, or tutoring sections), and should we prioritize ads or new features there?**
+10. **Where in the app do students spend the most time browsing (marketplace, delivery, or tutoring sections), and what opportunities does this open for prioritizing ads or new features?**
