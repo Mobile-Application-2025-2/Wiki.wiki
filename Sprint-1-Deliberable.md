@@ -46,6 +46,19 @@ Take a cut from each sell made from the marketplace and each delivery as referal
 
 # Personas:
 
+* Analitics Persona: Hamilton López Caro - head of the entrepreneurship center
+<img width="1521" height="1005" alt="final drawio" src="https://github.com/user-attachments/assets/1656b37b-eacb-4b30-be4e-21696f37f9af" />
+
+* Prospective User Persona 1. Eduardo Gomez - delivery guy
+<img width="1040" alt="image" src="https://github.com/user-attachments/assets/089023b1-3bce-4f5a-9af0-d70c3070b57d" />
+
+
+## Prospective User Persona 2. Mario Martinez - client/buyer
+<img width="1521" alt="thumbnail_image001" src="https://github.com/user-attachments/assets/dfb7d369-aca4-437e-9a40-10d243ecd447" />
+
+## Prospective User Persona 3. Andrés Ramírez - Seller
+<img width="1521" alt="persona map seller" src="https://github.com/user-attachments/assets/a7967f1e-b414-4f3f-b07d-51fdd2800591" />
+
 # Empathy Maps:
 
 # Business Questions:
