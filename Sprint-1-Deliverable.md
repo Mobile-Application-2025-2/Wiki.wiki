@@ -184,4 +184,4 @@ They are organized according to the required types specified in the assignment.
 
 
 # Ethics Video:
-# [Video] (https://uniandes-my.sharepoint.com/:v:/g/personal/c_avellanedac_uniandes_edu_co/EVO1aDQQCDhAvnQrGjlnRjMBDwy74RGPIqc7vPbfEyYWbg?e=TSe2h2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+* [Video] (https://uniandes-my.sharepoint.com/:v:/g/personal/c_avellanedac_uniandes_edu_co/EVO1aDQQCDhAvnQrGjlnRjMBDwy74RGPIqc7vPbfEyYWbg?e=TSe2h2&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
