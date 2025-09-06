@@ -12,11 +12,11 @@
 1. Journey map Brodelivery  
 2. Identify a persona  
 3. Empathy map  
-4. VD map
+4. App report Kotlin
 
 ## Daniel Ortiz
 1. Describe Brainstorming process  
-2. Explain the decision process  
+2. App report Flutter
 3. Empathy map  
 4. Context canvas  
 
