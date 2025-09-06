@@ -12,6 +12,7 @@
 ## Quick links:
 - Documentation and deliverables can be found on the Wiki: [https://github.com/Moviles-2025-20/Wiki/wiki](https://github.com/Moviles-2025-20/Wiki/wiki)
 - The product backlog can be found in the Kanban board, which applies for all repos: [https://github.com/orgs/Mobile-Application-2025-2/projects/1](https://github.com/orgs/Mobile-Application-2025-2/projects/1)
+- The closed milestones for this first sprint [https://github.com/Mobile-Application-2025-2/Wiki/milestones?state=closed](https://github.com/Mobile-Application-2025-2/Wiki/milestones?state=closed)
 - Repo for Flutter development: [https://github.com/Mobile-Application-2025-2/unimarket-flutter](https://github.com/Mobile-Application-2025-2/unimarket-flutter)
 - Repo for Kotlin development: [https://github.com/Mobile-Application-2025-2/unimarket-kotlin](https://github.com/Mobile-Application-2025-2/unimarket-kotlin)
 
