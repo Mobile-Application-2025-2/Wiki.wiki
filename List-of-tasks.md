@@ -12,7 +12,7 @@
 1. Journey map Brodelivery  
 2. Identify a persona  
 3. Empathy map  
-4. Organize final deliverable  
+4. VD map
 
 ## Daniel Ortiz
 1. Describe Brainstorming process  
