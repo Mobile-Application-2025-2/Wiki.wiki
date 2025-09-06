@@ -35,7 +35,7 @@
 ## María Paula Estupiñán
 1. Empathy map  
 2. Analytics persona  
-3. Description of the problem and solution  
+3. Review 12 FS and 12 QS
 4. App report Kotlin  
 
 ## Julián Rolón
