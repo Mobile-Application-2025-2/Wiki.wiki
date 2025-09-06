@@ -41,5 +41,5 @@
 ## Julián Rolón
 1. Identify a persona  
 2. 12 PAS  
-3. Q scenarios  
+3. Quality scenarios scenarios  
 4. App report Flutter
