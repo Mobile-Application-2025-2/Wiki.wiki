@@ -1,4 +1,26 @@
-* [List of tasks](https://github.com/Mobile-Application-2025-2/Wiki/wiki/List-of-tasks)
+# Team 43 - Deliverable Sprint 1
+
+| Name | Email | Subteam / technology |
+|---|---|---|
+| Daniel Fuentes | d.fuentese@uniandes.edu.co | Kotlin |
+| María Paula Estupiñan | m.estupinanm@uniandes.edu.co | Kotlin |
+|Cesar Avellaneda| c.avellanedac@uniandes.edu.co | Kotlin |
+|Daniel Felipe Ortiz| df.ortizv1@uniandes.edu.co | Flutter |
+| Julian Rolon | j.rolont@uniandes.edu.co | Flutter |
+| Javier Barrera | js.barrerat1@uniandes.edu.co | Flutter|
+
+## Quick links:
+- Documentation and deliverables can be found on the Wiki: [https://github.com/Moviles-2025-20/Wiki/wiki](https://github.com/Moviles-2025-20/Wiki/wiki)
+- The product backlog can be found in the Kanban board, which applies for all repos: [https://github.com/orgs/Mobile-Application-2025-2/projects/1](https://github.com/orgs/Mobile-Application-2025-2/projects/1)
+- Repo for Flutter development: [https://github.com/Mobile-Application-2025-2/unimarket-flutter](https://github.com/Mobile-Application-2025-2/unimarket-flutter)
+- Repo for Kotlin development: [https://github.com/Mobile-Application-2025-2/unimarket-kotlin](https://github.com/Mobile-Application-2025-2/unimarket-kotlin)
+
+# List of tasks
+
+In the next link are the individual and group tasks for every member of the team. 
+
+- https://github.com/Mobile-Application-2025-2/Wiki/wiki/List-of-tasks
+
 # Descriptions
 ## Problem:
 
