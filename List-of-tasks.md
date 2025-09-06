@@ -8,7 +8,7 @@
 7. Business Questions  
 8. Record an ethics video 
 -----------
-## Cesar
+## Cesar Avellaneda
 1. Journey map Brodelivery  
 2. Identify a persona  
 3. Empathy map  
