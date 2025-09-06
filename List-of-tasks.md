@@ -1,4 +1,3 @@
-# List of tasks
 ## Everyone
 1. Video of the solution  
 2. Deliver an interview  
