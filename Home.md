@@ -24,6 +24,12 @@
 
 # [Sprint 2](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-2)
 
+* [MS5](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-2-MS5)
+* [MS6](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-2-MS6)
+* [MS7](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-2-MS7)
+* [MS8](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-2-MS8)
+
+
 # [Sprint 3](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-3)
 
 # [Sprint 4](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-4)
