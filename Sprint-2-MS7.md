@@ -36,8 +36,8 @@ The next links go directly to the implementation of each view according to the v
 6. [explore buyer](https://github.com/Mobile-Application-2025-2/unimarket-kotlin/blob/main/app/src/main/java/com/example/unimarket/ui/explore/ExploreBuyerScreen.kt) 
 
 ### Flutter team
-- [repository](https://github.com/Mobile-Application-2025-2/unimarket-flutter)
-- [views](https://github.com/Mobile-Application-2025-2/unimarket-flutter/tree/develop/lib/views)
+- [repository](https://github.com/Mobile-Application-2025-2/unimarket-flutter/tree/develop)
+- [views](https://github.com/Mobile-Application-2025-2/unimarket-flutter/tree/develop/lib/ui/catalog/view)
 
 The next links go directly to the implementation of each view according to the view name in the figma.
 
