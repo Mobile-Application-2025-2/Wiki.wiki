@@ -1,7 +1,7 @@
 # MS7
 ## Figma
 
-El diseño con las diferentes vistas se encuentran acá:
+The disign of the diferent views are in the next link
 
 - [figma](https://www.figma.com/design/AZzrLdHA3PEpS3E5KLpjNF/unimarket-mockups?node-id=0-1&t=iPraqLwNluDXX3Q3-1)
 
