@@ -45,5 +45,5 @@ The next links go directly to the implementation of each view according to the v
 2. [login](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/views/login.dart)
 3. [create account](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/views/create-account.dart)
 4. [student code](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/views/sign-up.dart)
-5. 
+5. [chats](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/views/chats.dart) (Daniel pls change this, if you are an TA everything is good with this view)
 6. [explore buyer](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/views/explore_buyer.dart)  
