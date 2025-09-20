@@ -41,9 +41,9 @@ The next links go directly to the implementation of each view according to the v
 
 The next links go directly to the implementation of each view according to the view name in the figma.
 
-1. [signup](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/views/sign-up.dart)
-2. [login](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/views/login.dart)
-3. [create account](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/views/create-account.dart)
-4. [student code](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/views/sign-up.dart)
-5. [chats](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/views/chats.dart) (Daniel pls change this, if you are an TA everything is good with this view)
-6. [explore buyer](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/views/explore_buyer.dart)  
+1. [signup](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/ui/catalog/view/sign-up.dart)
+2. [login](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/ui/catalog/view/login.dart)
+3. [create account](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/ui/catalog/view/create-account.dart)
+4. [student code](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/ui/catalog/view/student_code.dart)
+5. [home page](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/ui/catalog/view/home_buyer.dart)
+6. [explore buyer](https://github.com/Mobile-Application-2025-2/unimarket-flutter/blob/develop/lib/ui/catalog/view/explore_buyer.dart)  
