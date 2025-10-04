@@ -154,7 +154,7 @@ They are organized according to the required types specified in the assignment.
 7. **Which payment methods (e.g., bank transfer, Nequi, university card) are least used, and what insights does this provide about which options to prioritize or phase out?**  
 8. **Which “favor” services (e.g., bringing snacks, making lines, picking up items) are most requested, and which are rarely used?**  
 9. **How frequently do students use the ratings and reviews feature to evaluate sellers or couriers, and what patterns in usage reveal about trust in the platform?**
-10. **How often do students use the “group purchase” option, and what does this reveal about its relevance and potential improvements?**
+10. **Which is the view with the most crashes and how it affect user experience?**
 
 ---
 
