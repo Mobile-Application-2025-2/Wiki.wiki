@@ -1,4 +1,12 @@
+# Business questions
+
+>[!important]
+> Please update this section!
+
 # Analytics Pipeline (AP)
+
+>[!task]
+> Please update this section!
 
 # Architecture
 
@@ -193,9 +201,9 @@ flowchart TB
 
 ```
 
-## Views
+# Views
 
-### Flutter
+## Flutter
 
 **Home Page Delivery (Daniel)**
 
