@@ -1,10 +1,11 @@
-## Architecture
+# Architecture
 - **Architectures used in the Flutter app:**
   - **MVC** (Views, Controllers, Models)
   - **Repository** (data access abstraction over Supabase)
 
 # Scope 
 - **Group goals:** 
+
 >[!important] 
 > Please update this section!
 
