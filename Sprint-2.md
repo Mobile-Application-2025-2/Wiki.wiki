@@ -1,3 +1,10 @@
+# View mockups
+
+link: https://www.figma.com/design/AZzrLdHA3PEpS3E5KLpjNF/unimarket-mockups?node-id=0-1&t=mAymQw1MF53e83ez-1
+
+<img width="882" height="381" alt="Captura de pantalla 2025-10-04 a la(s) 11 32 34 p m" src="https://github.com/user-attachments/assets/5f68dbcc-166d-475c-9585-f70618f2344a" />
+
+
 # Architecture
 - **Architectures used in the Flutter app:**
   - **MVC** (Views, Controllers, Models)
