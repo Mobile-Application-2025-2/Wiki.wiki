@@ -162,5 +162,6 @@ classDiagram
 
 ### Flutter
 
-**Home Page Delivery**
+**Home Page Delivery (Daniel)**
+
 ![WhatsApp Image 2025-10-04 at 22 26 15_b94c0721](https://github.com/user-attachments/assets/756808c2-dc3f-40c7-91f7-bbde9855f068)
