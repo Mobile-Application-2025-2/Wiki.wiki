@@ -1,4 +1,159 @@
-# [MS1](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-2-MS1)
-# [MS2](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-2-MS2)
-# [MS3](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-2-MS3)
-# [MS4](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-2-MS4)
+# Analytics Pipeline (AP)
+
+# Architecture
+
+## Entity diagram
+
+The following diagram shows all the entities in the system:
+
+```mermaid
+classDiagram
+    %% =============================
+    %% MAIN CLASSES
+    %% =============================
+
+    class User {
+        +int id
+        +string name
+        +string institutionalEmail
+        +string role  // buyer, seller, courier
+        +string phone
+        +string passwordHash
+        +string profilePicture
+        +bool verified
+        +createListing()
+        +sendMessage()
+        +placeOrder()
+    }
+
+    class Product {
+        +int id
+        +string name
+        +string description
+        +float price
+        +string category
+        +list~string~ tags
+        +string status  // available, paused, sold
+        +datetime publicationDate
+        +int stock
+        +updateStatus()
+        +editProduct()
+    }
+
+    class Order {
+        +int id
+        +datetime creationDate
+        +string status  // pending, confirmed, delivered, canceled
+        +float total
+        +string paymentMethod
+        +createDelivery()
+        +updateStatus()
+    }
+
+    class Delivery {
+        +int id
+        +string status  // assigned, on the way, completed
+        +string pickupAddress
+        +string deliveryAddress
+        +datetime assignedAt
+        +datetime deliveredAt
+        +calculateDuration()
+    }
+
+    class Review {
+        +int id
+        +int rating  // 1-5
+        +string comment
+        +datetime date
+    }
+
+    class Chat {
+        +int id
+        +datetime startedAt
+        +sendMessage()
+    }
+
+    class Message {
+        +int id
+        +string content
+        +datetime sentAt
+        +bool seen
+    }
+
+    class Payment {
+        +int id
+        +float amount
+        +string method
+        +datetime date
+        +string status  // pending, completed, failed
+        +processPayment()
+    }
+
+    class Category {
+        +int id
+        +string name
+        +string description
+    }
+
+    class Notification {
+        +int id
+        +string type
+        +string content
+        +datetime date
+        +bool read
+    }
+
+    %% =============================
+    %% CLASS RELATIONSHIPS
+    %% =============================
+
+    User "1" --> "many" Product : publishes >
+    User "1" --> "many" Order : places >
+    User "1" --> "many" Review : writes >
+    User "1" --> "many" Chat : participates >
+    User "1" --> "many" Delivery : performs (if courier) >
+
+    Product "1" --> "many" Review : receives >
+    Product "1" --> "1" Category : belongs to >
+    Order "1" --> "many" Product : contains >
+    Order "1" --> "1" Payment : generates >
+    Order "1" --> "1" Delivery : assigns >
+    Chat "1" --> "many" Message : contains >
+    Order "1" --> "1" Chat : coordinates >
+    User "1" --> "many" Notification : receives >
+```
+
+The following diagram shows the entities currently implemented by both teams:
+
+```mermaid
+classDiagram
+    class User {
+        +int id
+        +string name
+        +string email
+        +string role 
+        +string profilePicture
+        +bool verified
+    }
+
+    class Product {
+        +int id
+        +string name
+        +string description
+        +float price
+        +string category
+        +datetime publicationDate
+        +int stock
+    }
+
+    class Category {
+        +int id
+        +string name
+        +string description
+    }
+
+    %% Relationships
+    User "1" --> "many" Product : publishes >
+    Product "1" --> "1" Category : belongs to >
+
+```
