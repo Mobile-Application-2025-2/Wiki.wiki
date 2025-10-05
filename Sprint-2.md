@@ -155,12 +155,8 @@ classDiagram
     %% Relationships
     User "1" --> "many" Product : publishes >
     Product "1" --> "1" Category : belongs to >
-
 ```
 
-## Components diagram
-
-```
 ## Components diagram
 ```mermaid
 flowchart TB
