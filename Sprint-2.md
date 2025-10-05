@@ -281,7 +281,7 @@ flowchart TB
 
 **SignIn (Julian)**
 
-<img width="374" height="619" alt="Captura de pantalla 2025-10-04 a la(s) 11 19 47 p m" src="https://github.com/user-attachments/assets/2f519953-dbb5-466a-b628-e1cf476fa3b1" />
+<img width="286" height="576" alt="Captura de pantalla 2025-10-04 a la(s) 11 38 25 p m" src="https://github.com/user-attachments/assets/df820e05-4ba4-42fe-894a-4df0317645d0" />
 
 Succesfull: 
 
