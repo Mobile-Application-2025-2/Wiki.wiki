@@ -158,6 +158,45 @@ classDiagram
 
 ```
 
+## Components diagram
+
+```
+## Components diagram
+```mermaid
+flowchart TB
+    %% ====================================
+    %% FLUTTER APP
+    %% ====================================
+    subgraph C1["Flutter Application (MVC Architecture)"]
+        direction TB
+
+        %% LAYERS
+        V1["View Layer\n(Flutter UI Widgets\nScreens & Components)"]
+        C1C["Controller Layer\n(Handles user input & business logic)"]
+        M1["Model Layer\n(Data models & repositories)"]
+
+        %% CONNECTIONS INSIDE APP
+        V1 --> C1C
+        C1C --> M1
+    end
+
+    %% ====================================
+    %% SUPABASE BACKEND
+    %% ====================================
+    subgraph C2["Supabase Backend"]
+        direction TB
+        B1["Supabase Auth\n(User authentication & session tokens)"]
+        B2["Supabase Database (PostgreSQL)\nPublic schema: users, products, categories"]
+    end
+
+    %% ====================================
+    %% INTERACTIONS
+    %% ====================================
+    M1 -->|"Supabase SDK (Dart)"| B1
+    M1 -->|"Supabase SDK (Dart)"| B2
+
+```
+
 ## Views
 
 ### Flutter
