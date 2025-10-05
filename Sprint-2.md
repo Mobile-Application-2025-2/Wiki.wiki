@@ -41,8 +41,40 @@
 
 # Analytics Pipeline (AP)
 
->[!important]
-> Please update this section!
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/952b3aa9-08ff-4edb-b228-ec0ca211cb31" />
+
+The pipeline turns **raw app interactions** into **dashboard-ready metrics** using **Flutter + Supabase** only. It favors a simple ELT approach: *collect → store (raw) → transform (SQL) → aggregate (materialized views) → visualize*.
+
+## Steps
+
+1. **Instrumentation**
+   - The app logs lightweight, non-PII events (e.g., `screen_view`, `delivery_requested`) with `auth_user_id` and minimal `props`.
+   - Events are sent via the Supabase client.
+
+2. **Ingestion & Storage (Supabase)**
+   - Events land in an **append-only** table: `events_raw(ts, event_name, screen, props jsonb, auth_user_id)`.
+   - Operational data lives in normalized tables: `deliveries`, `categories`, `users`.
+
+3. **Transformation (SQL Views)**
+   - SQL views convert JSON `props` into **typed columns** (e.g., `favor_kind`, `category_id`) and **join** with operational tables for enrichment.
+   - Example views: `v_delivery_events`, `v_time_dim`, `v_category_demand`.
+
+4. **Aggregation (Materialized Views)**
+   - Heavy group-bys are precomputed for performance:
+     - `mv_hourly_demand` (requests by hour & favor_kind)
+     - `mv_category_popularity` (requests by category/type)
+
+5. **Orchestration**
+   - `pg_cron` **refreshes** materialized views on a schedule (e.g., hourly), keeping dashboards fast and up-to-date.
+
+6. **Visualization**
+   - Dashboards read materialized views using **Supabase Charts** (or **Metabase**) to answer business questions.
+
+## Why this works for our questions
+- Demand by favor/category → `v_delivery_events` → `mv_category_popularity`.
+- Peak hours/days → `mv_hourly_demand` (+ `v_time_dim`).
+- Screen usage/crash correlation (next step) → join `screen_view` with crash tool exports.
+
 
 ## Data source: Supabase (PostgreSQL, RLS).
 - Tables relevant to Home flow:
