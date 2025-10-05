@@ -1,7 +1,9 @@
 # Business questions
 
->[!important]
-> Please update this section!
+The business questions that were answered are:
+- Which is the view with the most crashes and how it affect user experience?
+- Which “favor” services (e.g., bringing snacks, making lines, picking up items) are most requested, and which are rarely used?
+- At what times of the day do students most frequently request delivery of snacks, meals, or supplies?
 
 # Analytics Pipeline (AP)
 
