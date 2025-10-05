@@ -297,10 +297,10 @@ flowchart TB
 
 <img width="1037" height="1293" alt="image" src="https://github.com/user-attachments/assets/c07cd1e8-a54c-4e35-ac21-773cecbcfacf" />
 
-**Home Page Delivery (Cesar)**
+**Home Page Buyer (Cesar)**
 <img width="1042" height="1294" alt="image" src="https://github.com/user-attachments/assets/0c5634cc-bbfd-4d8f-852a-11c297a51b45" />
 
-**Home Page Buyer (Cesar)**
+**Home Page Delivery (Cesar)**
 <img width="1038" height="1292" alt="image" src="https://github.com/user-attachments/assets/f160df68-6977-4249-9703-29f8bfa31197" />
 
 
