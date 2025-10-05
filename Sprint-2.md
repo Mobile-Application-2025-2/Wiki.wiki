@@ -50,8 +50,8 @@
 - Client initialization in `app/supabase_config.dart`
 - **Kotlin team:** *(add SDKs/services used)*
 
-## Sensor Feature (Required)
-- **Device GPS** (Flutter)
+## Sensor Feature
+- **Device GPS**
 - Permission request flow
 - My-location layer enabled on the map
 - Camera animation to the current position on demand (FAB)
