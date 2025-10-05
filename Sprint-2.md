@@ -267,6 +267,7 @@ flowchart TB
 
 ## Flutter
 **Welcome Page (Julian)**
+<img width="374" height="619" alt="Captura de pantalla 2025-10-04 a la(s) 11 19 47 p m" src="https://github.com/user-attachments/assets/54e0860b-4f31-49df-be07-854643cb9967" />
 
 **SignIn (Julian)**
 
