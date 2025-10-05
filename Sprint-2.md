@@ -4,7 +4,9 @@
   - **Repository** (data access abstraction over Supabase)
 
 # Scope 
-- **Group goals:** >[!important] > Please update this section!
+- **Group goals:** 
+>[!important] 
+> Please update this section!
 
 
 # Business questions
