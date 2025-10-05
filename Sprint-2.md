@@ -283,13 +283,22 @@ flowchart TB
 ## Kotlin
 **Welcome Page (Maria Paula)**
 
+<img width="1026" height="1296" alt="image" src="https://github.com/user-attachments/assets/619170a1-3f45-4953-bff4-f8fd36edeebb" />
+
 **SignIn (Maria Paula)**
+
+<img width="1041" height="1302" alt="image" src="https://github.com/user-attachments/assets/063d80f9-2648-4694-8ffd-23ac02e03f48" />
 
 **Create Account (Daniel Fuentes)**
 
+<img width="1040" height="1298" alt="image" src="https://github.com/user-attachments/assets/bf5246b3-4b4d-412d-88ce-aaebb9ebd517" />
+
 **Id/type validation (Daniel Fuentes)**
 
+<img width="1037" height="1293" alt="image" src="https://github.com/user-attachments/assets/c07cd1e8-a54c-4e35-ac21-773cecbcfacf" />
+
 **Home Page Delivery (Cesar)**
+<img width="1042" height="1294" alt="image" src="https://github.com/user-attachments/assets/0c5634cc-bbfd-4d8f-852a-11c297a51b45" />
 
 **Home Page Buyer (Cesar)**
 
