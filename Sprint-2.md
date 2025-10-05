@@ -11,12 +11,7 @@
 - **Architectures used in the Flutter app:**
   - **MVC** (Views, Controllers, Models)
   - **Repository** (data access abstraction over Supabase)
-
-# Scope 
-- **Group goals:** 
-
->[!important] 
-> Please update this section!
+  - **Singleton** (To mantain only one instance of the user session)
 
 
 # Business questions
