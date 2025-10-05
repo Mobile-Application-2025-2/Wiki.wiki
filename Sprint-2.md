@@ -35,7 +35,7 @@
 >[!important]
 > Please update this section!
 
-**Data source:** **Supabase** (PostgreSQL, RLS).
+## Data source: Supabase (PostgreSQL, RLS).
 - Tables relevant to Home flow:
   - `categories(id, name, type, image, selection_count, created_at, updated_at)`
   - `deliveries(id, product, category, time, address_delivery, address_pickup, price, delivery_person, buyer_person, created_at, updated_at)`
