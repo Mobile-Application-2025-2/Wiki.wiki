@@ -279,6 +279,7 @@ Succesfull:
 <img width="367" height="586" alt="Captura de pantalla 2025-10-04 a la(s) 11 22 05 p m" src="https://github.com/user-attachments/assets/577774c0-273f-4cbf-afcf-8ddacc23f548" />
 
 Failure: 
+
 <img width="375" height="621" alt="Captura de pantalla 2025-10-04 a la(s) 11 23 07 p m" src="https://github.com/user-attachments/assets/c102fa02-f762-4f42-8074-e17b9320730f" />
 
 
