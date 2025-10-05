@@ -1,16 +1,57 @@
-# Business questions
+## Architecture
+- **Architectures used in the Flutter app:**
+  - **MVC** (Views, Controllers, Models)
+  - **Repository** (data access abstraction over Supabase)
 
-The business questions that were answered are:
-- Which is the view with the most crashes and how it affect user experience?
-- Which “favor” services (e.g., bringing snacks, making lines, picking up items) are most requested, and which are rarely used?
-- At what times of the day do students most frequently request delivery of snacks, meals, or supplies?
+# Scope 
+- **Group goals:** >[!important] > Please update this section!
+
+
+# Business questions
+1. **Which “favor” services (bringing snacks, making lines, picking up items) are most requested, and which are rarely used?**
+ - **Plan:** log `delivery_requested` events with `{ category_id, category_type, favor_kind, timestamp }`.
+ - **Query (Supabase SQL example):**
+   ```sql
+   select c.type, count(*) as total
+   from deliveries d
+   join categories c on c.id = d.category
+   group by c.type
+   order by total desc;
+   ```
+
+2. **Which is the view with the most crashes and how does it affect user experience?**
+ - **Plan:** log `screen_view{screen}` on navigation; integrate crash reporter; correlate `crashes_by_screen` with session drop-off.
+ - **Event hook (Flutter example):**
+   ```dart
+   analytics.logEvent(name: 'screen_view', parameters: {'screen': routeName});
+   ```
+ - **Metrics:** crash count per screen, time-to-crash, post-crash return rate.
 
 # Analytics Pipeline (AP)
 
 >[!important]
 > Please update this section!
 
-# Architecture
+- **Data source:** **Supabase** (PostgreSQL, RLS).
+- Tables relevant to Home flow:
+  - `categories(id, name, type, image, selection_count, created_at, updated_at)`
+  - `deliveries(id, product, category, time, address_delivery, address_pickup, price, delivery_person, buyer_person, created_at, updated_at)`
+  - `users(id, name, email, type, id_type, id_number, created_at, updated_at)`
+
+
+## External Services & Permissions
+- **Google Maps SDK (Android)**
+- API key via `<meta-data name="com.google.android.geo.API_KEY" ...>`
+- Permissions: `ACCESS_FINE_LOCATION`, `ACCESS_COARSE_LOCATION`
+- **Supabase Flutter**
+- Client initialization in `app/supabase_config.dart`
+- **Kotlin team:** *(add SDKs/services used)*
+
+## Sensor Feature (Required)
+- **Device GPS** (Flutter)
+- Permission request flow
+- My-location layer enabled on the map
+- Camera animation to the current position on demand (FAB)
 
 ## Entity diagram
 
@@ -202,6 +243,26 @@ flowchart TB
     M1 -->|"Supabase SDK (Dart)"| B2
 
 ```
+## Implemented Features
+### Flutter 
+**Daniel F. Ortiz**
+- **Home view UI**
+- Map as background (`google_maps_flutter`)
+- **Card overlay** (mock content: “Cliff Rogers”, ETA 10 mins, Deliver to “W-403”)
+- **Footer** with 4 icon buttons (visual only)
+- **FAB (my location)** positioned above the card and below the footer via `Stack` ordering
+- **Sensor**: GPS via `geolocator`
+- Requests permission, shows blue location dot, centers camera on user
+- **Repository layer**
+- Contracts for `CategoryRepository`, `DeliveryRepository`, `UserRepository`
+- Supabase implementations using `.select()`, `.maybeSingle()`, `limit`, `order`
+- **External services**
+- Google Maps SDK (Android manifest key + location permissions)
+- Supabase client initialized once and reused
+
+### Kotlin
+- *(teammates add their implemented features here)*
+***
 
 # Views
 
@@ -211,19 +272,12 @@ flowchart TB
 
 ![WhatsApp Image 2025-10-04 at 22 26 15_b94c0721](https://github.com/user-attachments/assets/756808c2-dc3f-40c7-91f7-bbde9855f068)
 
-## Kotlin
-** Welcome Page (Maria Paula) **
+## Known Limitations & Next Steps
+- Footer buttons are visual; controller wiring pending.
+- Repository currently covers read paths for Home; create/update flows next.
+- Crash/analytics dashboards will show results after data collection.
+- Authentication screens exist; complete flow + RLS policy review with team.
 
-** SignIn (Maria Paula) **
-
-** Create Account (Daniel) **
-
-** Type of user (Daniel) **
-
-** Home Page Delivery (Cesar) **
-
-** Home Page Buyer (Cesar) **
- 
 # Ethics video
 
 >[!important]
