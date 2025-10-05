@@ -271,6 +271,19 @@ flowchart TB
 
 ![WhatsApp Image 2025-10-04 at 22 26 15_b94c0721](https://github.com/user-attachments/assets/756808c2-dc3f-40c7-91f7-bbde9855f068)
 
+## Kotlin
+**Welcome Page (Maria Paula)**
+
+**SignIn (Maria Paula)**
+
+**Create Account (Daniel Fuentes)**
+
+**Id/type validation (Daniel Fuentes)**
+
+**Home Page Delivery (Cesar)**
+
+**Home Page Buyer (Cesar)**
+
 ## Known Limitations & Next Steps
 - Footer buttons are visual; controller wiring pending.
 - Repository currently covers read paths for Home; create/update flows next.
