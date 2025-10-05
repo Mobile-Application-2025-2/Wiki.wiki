@@ -299,6 +299,10 @@ Failure:
 
 **Home Page Buyer (Javier)**
 
+<img width="290" height="630" alt="Captura de pantalla 2025-10-04 a la(s) 11 29 38 p m" src="https://github.com/user-attachments/assets/b1245171-f2f7-4183-8e38-305197e9b753" />
+
+
+
 ## Kotlin
 **Welcome Page (Maria Paula)**
 
