@@ -267,12 +267,15 @@ flowchart TB
 
 ## Flutter
 **Welcome Page (Julian)**
+
 <img width="374" height="619" alt="Captura de pantalla 2025-10-04 a la(s) 11 19 47 p m" src="https://github.com/user-attachments/assets/54e0860b-4f31-49df-be07-854643cb9967" />
 
 **SignIn (Julian)**
+
 <img width="374" height="619" alt="Captura de pantalla 2025-10-04 a la(s) 11 19 47 p m" src="https://github.com/user-attachments/assets/2f519953-dbb5-466a-b628-e1cf476fa3b1" />
 
 Succesfull: 
+
 <img width="367" height="586" alt="Captura de pantalla 2025-10-04 a la(s) 11 22 05 p m" src="https://github.com/user-attachments/assets/577774c0-273f-4cbf-afcf-8ddacc23f548" />
 
 Failure: 
@@ -281,7 +284,13 @@ Failure:
 
 **Create Account (Julian)**
 
+<img width="288" height="614" alt="Captura de pantalla 2025-10-04 a la(s) 11 25 15 p m" src="https://github.com/user-attachments/assets/c7744c98-c523-4fb3-8ecc-629722c148ff" />
+
+
 **Id/type validation (Javier)**
+
+<img width="383" height="677" alt="Captura de pantalla 2025-10-04 a la(s) 10 50 42 p m" src="https://github.com/user-attachments/assets/0e8b552f-e8d8-4ed1-90ee-bafcace71a07" />
+
 
 **Home Page Delivery (Daniel)**
 
