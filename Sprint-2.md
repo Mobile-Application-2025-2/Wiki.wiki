@@ -247,8 +247,6 @@ flowchart TB
 
 ```
 ## Implemented Features
-### Flutter 
-**Daniel F. Ortiz**
 - **Home view UI**
 - Map as background (`google_maps_flutter`)
 - **Card overlay** (mock content: “Cliff Rogers”, ETA 10 mins, Deliver to “W-403”)
@@ -263,8 +261,6 @@ flowchart TB
 - Google Maps SDK (Android manifest key + location permissions)
 - Supabase client initialized once and reused
 
-### Kotlin
-- *(teammates add their implemented features here)*
 ***
 
 # Views
