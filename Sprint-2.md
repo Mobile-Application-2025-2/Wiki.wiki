@@ -57,41 +57,40 @@
    order by day_local desc;
    ```
 
-# Analytics Pipeline (AP)
+## Analytics Pipeline (AP) — What we actually implemented
 
-<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/952b3aa9-08ff-4edb-b228-ec0ca211cb31" />
+**Goal.** Turn existing operational data into dashboard-ready metrics using **Supabase SQL + Reports**.
 
-The pipeline turns **raw app interactions** into **dashboard-ready metrics** using **Flutter + Supabase** only. It favors a simple ELT approach: *collect → store (raw) → transform (SQL) → aggregate (materialized views) → visualize*.
+### Overview (ELT)
+**collect (source)** → **transform (SQL views)** → **visualize (Reports/Charts)**  
+*(No event table or cron yet; we used the existing operational tables.)*
 
-## Steps
+### Source (Operational Data)
+- `public.categories` — uses **selection_count** as the popularity signal.
+- (Available but not used in this sprint: `deliveries`, `users`.)
 
-1. **Instrumentation**
-   - The app logs lightweight, non-PII events (e.g., `screen_view`, `delivery_requested`) with `auth_user_id` and minimal `props`.
-   - Events are sent via the Supabase client.
+### Transform (SQL Views)
+We created views to aggregate and order popularity:
 
-2. **Ingestion & Storage (Supabase)**
-   - Events land in an **append-only** table: `events_raw(ts, event_name, screen, props jsonb, auth_user_id)`.
-   - Operational data lives in normalized tables: `deliveries`, `categories`, `users`.
+- **`v_category_selection`**  
+  List categories ordered by `selection_count` (desc), including `id`, `name`, `type`, `selection_count`, `updated_at`.
 
-3. **Transformation (SQL Views)**
-   - SQL views convert JSON `props` into **typed columns** (e.g., `favor_kind`, `category_id`) and **join** with operational tables for enrichment.
-   - Example views: `v_delivery_events`, `v_time_dim`, `v_category_demand`.
+- **`v_category_selection_by_type`**  
+  Sum of `selection_count` grouped by `type` → `total_selections`.
 
-4. **Aggregation (Materialized Views)**
-   - Heavy group-bys are precomputed for performance:
-     - `mv_hourly_demand` (requests by hour & favor_kind)
-     - `mv_category_popularity` (requests by category/type)
+*(These views replace the earlier idea of `events_raw`, `v_delivery_events`, etc., for this sprint.)*
 
-5. **Orchestration**
-   - `pg_cron` **refreshes** materialized views on a schedule (e.g., hourly), keeping dashboards fast and up-to-date.
+### Visualization (Dashboard)
+Built in **Supabase → Reports → Charts** using the views above:
+- **Category Popularity (by Selection Count)** — Bar chart (X=`name`, Y=`selection_count`) from `v_category_selection`.
+- **Popularity by Type** — Bar/Pie (X=`type`, Y=`total_selections`) from `v_category_selection_by_type`.
 
-6. **Visualization**
-   - Dashboards read materialized views using **Supabase Charts** (or **Metabase**) to answer business questions.
+### Business Question Covered (my BQ)
+**Which “favor” services/categories are most and least requested?**  
+Answered via **Popularity by Type** (and by category) using `selection_count`.
 
-## Why this works for our questions
-- Demand by favor/category → `v_delivery_events` → `mv_category_popularity`.
-- Peak hours/days → `mv_hourly_demand` (+ `v_time_dim`).
-- Screen usage/crash correlation (next step) → join `screen_view` with crash tool exports.
+### Notes / Next Steps
+- If needed for future sprints, we can extend the pipeline with **event ingestion** (`events_raw`) and add **time-based** charts (e.g., hourly demand) plus **pg_cron** refresh. For Sprint 2, the implemented pipeline relies on the **`categories.selection_count`** metric and SQL views + dashboards.
 
 
 ## Data source: Supabase (PostgreSQL, RLS).
