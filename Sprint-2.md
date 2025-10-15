@@ -59,15 +59,12 @@
 
 ## Analytics Pipeline (AP) — What we actually implemented
 
-**Goal.** Turn existing operational data into dashboard-ready metrics using **Supabase SQL + Reports**.
-
-### Overview (ELT)
+### Overview
 **collect (source)** → **transform (SQL views)** → **visualize (Reports/Charts)**  
 *(No event table or cron yet; we used the existing operational tables.)*
 
-### Source (Operational Data)
+### Source
 - `public.categories` — uses **selection_count** as the popularity signal.
-- (Available but not used in this sprint: `deliveries`, `users`.)
 
 ### Transform (SQL Views)
 We created views to aggregate and order popularity:
@@ -78,20 +75,10 @@ We created views to aggregate and order popularity:
 - **`v_category_selection_by_type`**  
   Sum of `selection_count` grouped by `type` → `total_selections`.
 
-*(These views replace the earlier idea of `events_raw`, `v_delivery_events`, etc., for this sprint.)*
-
 ### Visualization (Dashboard)
 Built in **Supabase → Reports → Charts** using the views above:
 - **Category Popularity (by Selection Count)** — Bar chart (X=`name`, Y=`selection_count`) from `v_category_selection`.
 - **Popularity by Type** — Bar/Pie (X=`type`, Y=`total_selections`) from `v_category_selection_by_type`.
-
-### Business Question Covered (my BQ)
-**Which “favor” services/categories are most and least requested?**  
-Answered via **Popularity by Type** (and by category) using `selection_count`.
-
-### Notes / Next Steps
-- If needed for future sprints, we can extend the pipeline with **event ingestion** (`events_raw`) and add **time-based** charts (e.g., hourly demand) plus **pg_cron** refresh. For Sprint 2, the implemented pipeline relies on the **`categories.selection_count`** metric and SQL views + dashboards.
-
 
 ## Data source: Supabase (PostgreSQL, RLS).
 - Tables relevant to Home flow:
