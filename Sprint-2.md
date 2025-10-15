@@ -26,13 +26,36 @@
    order by total desc;
    ```
 
-2. **Which is the view with the most crashes and how does it affect user experience?**
- - **Plan:** log `screen_view{screen}` on navigation; integrate crash reporter; correlate `crashes_by_screen` with session drop-off.
- - **Event hook (Flutter example):**
-   ```dart
-   analytics.logEvent(name: 'screen_view', parameters: {'screen': routeName});
+2. **At what times of the day do students most frequently request delivery of snacks, meals, or supplies?**
+ - **Plan:** log `delivery_requested` events with `{ category_id, category_type, favor_kind, timestamp }`.
+ - **Query (Supabase SQL example):**
+   ```sql
+   select
+  case
+    when c.type in ('comida_rapida','comida_casera') then 'meals'
+    when c.type in ('papeleria','venta_varios')       then 'supplies'
+    when c.type in ('snacks','dulces')                then 'snacks'
+    else 'other'
+  end as bucket,
+  extract(hour from (d.time at time zone 'America/Bogota')) as hour_local,
+  count(*) as total
+from deliveries d
+join categories c on c.id = d.category
+group by bucket, hour_local
+order by total desc;
    ```
- - **Metrics:** crash count per screen, time-to-crash, post-crash return rate.
+
+3. **How many users create an account on the application per day?**
+ - **Plan:** log `auth_event` with `{ user_id, event_type, timestamp } where event_type ∈ {'sign_up','login'}`.
+ - **Query (Supabase SQL example):**
+   ``` sql
+select
+  date_trunc('day', (u.created_at at time zone 'America/Bogota')) as day_local,
+  count(*) as signups
+from users u
+group by day_local
+order by day_local desc;
+   ```
 
 # Analytics Pipeline (AP)
 
