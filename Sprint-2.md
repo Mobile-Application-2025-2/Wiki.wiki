@@ -31,30 +31,30 @@
  - **Query (Supabase SQL example):**
    ```sql
    select
-  case
-    when c.type in ('comida_rapida','comida_casera') then 'meals'
-    when c.type in ('papeleria','venta_varios')       then 'supplies'
-    when c.type in ('snacks','dulces')                then 'snacks'
+   case
+   when c.type in ('comida_rapida','comida_casera') then 'meals'
+   when c.type in ('papeleria','venta_varios')       then 'supplies'
+   when c.type in ('snacks','dulces')                then 'snacks'
     else 'other'
-  end as bucket,
-  extract(hour from (d.time at time zone 'America/Bogota')) as hour_local,
-  count(*) as total
-from deliveries d
-join categories c on c.id = d.category
-group by bucket, hour_local
-order by total desc;
+   end as bucket,
+   extract(hour from (d.time at time zone 'America/Bogota')) as hour_local,
+   count(*) as total
+   from deliveries d
+   join categories c on c.id = d.category
+   group by bucket, hour_local
+   order by total desc;
    ```
 
 3. **How many users create an account on the application per day?**
  - **Plan:** log `auth_event` with `{ user_id, event_type, timestamp } where event_type ∈ {'sign_up','login'}`.
  - **Query (Supabase SQL example):**
    ``` sql
-select
-  date_trunc('day', (u.created_at at time zone 'America/Bogota')) as day_local,
-  count(*) as signups
-from users u
-group by day_local
-order by day_local desc;
+   select
+     date_trunc('day', (u.created_at at time zone 'America/Bogota')) as day_local,
+     count(*) as signups
+   from users u
+   group by day_local
+   order by day_local desc;
    ```
 
 # Analytics Pipeline (AP)
