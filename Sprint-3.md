@@ -28,6 +28,74 @@ These updates ensure the app is stable, scalable, and aligned with the sprint’
 
 
 # 2. Delivered Functionalities
+```markdown
+# 2. Eventual Connectivity Strategy
+
+## A) Catalog/Home read flow with cache-then-network
+**Views:** home_buyer, home_page_buyer
+
+**Behavior**
+- When the user opens the home screen, the repository instantly serves cached businesses and products so that the UI renders without waiting for the network.
+- If the device is online and the cache Time-To-Live (TTL) has expired (for example, 15 minutes) or the user performs a pull-to-refresh action, the repository fetches updated data from the API and replaces the cache. The list refreshes seamlessly without blocking the interface.
+
+**Why this choice**
+- It provides immediate feedback and usability even when the network is slow or absent.
+- It improves perceived performance with minimal architectural complexity.
+- It focuses on read-heavy views where users spend most of their time.
+
+**Design**
+- Repository pattern using local storage (Hive) for cached data.
+- Cached entities: list of businesses and products required by the home views.
+- TTL controls data freshness; manual pull-to-refresh always forces an update.
+
+**Edge cases**
+- When the cache is empty and there is no connectivity, the app displays an empty state with an “Offline” banner and a retry option once the connection is restored.
+
+---
+
+## B) Login with offline session resume
+**View:** login
+
+**Behavior**
+- If a valid session token exists locally, the user can enter a read-only home mode backed by cached data even while offline.
+- If there is no valid session, the login screen shows a clear “No connection” banner, and the sign-in button remains disabled until connectivity returns.
+
+**Why this choice**
+- Avoids unnecessary lock-outs for returning users during connectivity issues.
+- Maintains security by preventing new logins without server verification.
+- Simple to implement using the session data already persisted from previous logins.
+
+**Design**
+- Session manager reads a locally stored token and its expiration time.
+- Conditional navigation:  
+  - **Valid session + offline:** route to cached home.  
+  - **No session or expired token:** stay on login with offline notice.  
+- Network-required actions in offline mode remain disabled.
+
+**Edge cases**
+- If the stored token has expired while offline, the app stays on the login screen, showing a disabled submit button and the offline message.
+
+---
+
+## Architecture components (shared by A and B)
+- **Local store (Hive/SQLite):**  
+  - `products_cache`, `business_cache`, `session_local`
+- **ConnectivityService:** emits online/offline status as a reactive stream.
+- **Repository layer:** manages cache TTL and API access, serving cached data first and refreshing when online.
+- **UI elements:** offline banner, pull-to-refresh, and empty-state placeholders for cold-start offline mode.
+
+---
+
+## Demo plan (Viva Voce)
+1) **Home cache-first scenario**
+   - Launch the app in airplane mode with a prepopulated cache → the list loads instantly with an offline banner.
+   - Disable airplane mode → perform pull-to-refresh → list updates with new data; TTL refresh is logged.
+
+2) **Login resume scenario**
+   - Case 1: valid stored session → start offline → user navigates to cached home in read-only mode.
+   - Case 2: no valid session → start offline → login button is disabled and “No connection” banner shown.
+
+
 # 3. Business Question (BQ)
 
 | # | Question | SE4MA Type | Assigned to |
