@@ -1,6 +1,26 @@
 # 1. Sprint Summary
 # 2. Delivered Functionalities
 # 3. Business Question (BQ)
+# 3. Business Question (BQ)
+
+# 3. Business Question (BQ)
+
+| # | Question | SE4MA Type | Assigned to |
+|:--:|:--|:--:|:--|
+| 1 | How many new accounts are created each day? | 4 – Data-driven benefits | Daniel Ortiz |
+| 2 | What are the most searched categories within the app? | 3 – Feature analysis | María Paula |
+| 3 | Which “favor” services (e.g., bringing snacks, making lines, picking up items) are most requested, and which are rarely used? | 4 – Data-driven benefits | Daniel Ortiz |
+| 4 | What are the most popular businesses among users? | 2 – User experience improvement | Daniel Fuentes |
+| 5 | What are the most popular products within each business? | 2 – User experience improvement | César |
+| 6 | How many purchases are completed using the shopping cart? | 4 – Data-driven benefits | Julián Rolón |
+| 7 | At what time of day are most purchases made within the app? | 4 – Data-driven benefits | Javier |
+| 8 | How many days typically pass since a user’s last order, and what patterns help determine the optimal timing for personalized reminders? | 2 – User experience improvement | Javier |
+| 9 | Which payment methods (e.g., bank transfer, Nequi, university card) are least used, and what insights does this provide about which options to prioritize or phase out? | 3 – Feature analysis | Julián Rolón |
+| 10 | How long have users been at the university, and in which semester are they currently enrolled? | 4 – Data-driven benefits | Daniel Fuentes |
+| 11 | How many people decide to visit a business after searching for it in the app? | 4 – Data-driven benefits | María Paula |
+| 12 | How frequently do users use the map feature within the app? | 3 – Feature analysis | César |
+
+
 # 4. Eventual Connectivity Strategy
 Primary strategy: Offline-first Cart and Favorites (Outbox pattern + Cache-then-Network)
 
