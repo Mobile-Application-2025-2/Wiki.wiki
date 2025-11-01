@@ -1,9 +1,6 @@
 # 1. Sprint Summary
 # 2. Delivered Functionalities
 # 3. Business Question (BQ)
-# 3. Business Question (BQ)
-
-# 3. Business Question (BQ)
 
 | # | Question | SE4MA Type | Assigned to |
 |:--:|:--|:--:|:--|
