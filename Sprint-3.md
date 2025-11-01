@@ -1,4 +1,3 @@
-# Sprint 3 – App Implementation and Definition
 # 1. Sprint Summary
 # 2. Delivered Functionalities
 # 3. Business Question (BQ)
