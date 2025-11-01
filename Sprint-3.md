@@ -326,35 +326,80 @@ This optional micro-feature improves UX without new screens and leverages the sa
 * Consider `HiveAesCipher` (or OS keystore) for encrypting sensitive session fields on release builds.
 * Provide a “Sign out” action that clears `session_local` and volatile caches.
 
----
 
-## Alignment with Sprint 3
+# 6. Caching Strategy
+# 6. Caching Strategy
 
-This local storage design provides:
+We implement a **cache-then-network** strategy focused on the existing views (`home_buyer`, `home_page_buyer`, `login`). This fulfills Sprint 3’s requirement to include at least one caching strategy. 
 
-1. **Session persistence** to support offline resume at login, and
-2. **Cache-then-Network** lists for instant rendering on home screens—fulfilling the requirement to implement at least one local storage strategy for the mobile app.
+## A) Goals and scope
+- **Fast first render** on home screens using local cached data.
+- **Graceful offline behavior**: if no network, keep the UI usable with cached lists.
+- **Deterministic freshness** via a short **TTL (15 minutes)**, plus manual refresh.
+
+## B) Data model (Hive/SQLite)
+- `business_cache`: `{ payload: <JSON string>, savedAt: <ISO-8601> }`
+- `products_cache`: `{ payload: <JSON string>, savedAt: <ISO-8601> }`
+- Optional per-key partitioning (e.g., `business_cache:<campus>` or `products_cache:<category>`).
+
+## C) Read path (cache-first)
+1. Repository checks cache by key.
+2. If entry exists:
+   - Parse on a background isolate with `compute()` to avoid jank (ties to §4A).
+   - If `now - savedAt <= TTL`, return immediately (fresh).
+   - If stale, **return stale data immediately** and trigger a background refresh.
+3. If no entry (cold start):
+   - Try network; on success, persist and return.
+   - If offline, return empty state with explicit “Offline” notice.
 
 
-# 6. Multi-Threading / Concurrency Strategy
-# 7. Caching Strategy
-Primary strategy: Cache-then-Network Repository pattern
+## D) Refresh path (network-then-cache)
 
-What we cache:
-- Product listings, categories, and analytics responses (e.g., top visited products).
-- Each cache entry includes a timestamp (TTL = 15 minutes).
+* Triggers:
 
-Implementation:
-- A ProductRepository first serves data from local Hive cache, then (if online) fetches updated data from the Supabase API and replaces the cached version.
-- The UI (Explore and Home screens) always renders immediately from cached data for fast startup.
-- cached_network_image handles image caching automatically at the OS level.
+  * TTL expiration, or
+  * User **pull-to-refresh**, or
+  * App regains connectivity.
+* Steps:
 
-Cache invalidation policy:
-- If cache age > 15 minutes or user triggers pull-to-refresh, repository refreshes data from the network.
-- Old entries are overwritten atomically to prevent stale reads.
+  1. Fetch from API.
+  2. Overwrite cache atomically.
+  3. Notify listeners (Provider/ChangeNotifier) to rebind the UI.
 
-Why this works well:
-This approach minimizes redundant network calls, accelerates app loading times, and ensures users can still explore products offline. It complements the local storage and eventual connectivity mechanisms by providing a quick-access layer for read operations.
+```dart
+Future<void> _refreshProducts(Box box) async {
+  final remote = await api.fetchProductsJson();
+  await box.put('list', {
+    'payload': remote,
+    'savedAt': DateTime.now().toIso8601String(),
+  });
+  notifyListeners(); // or vm.refresh()
+}
+```
+
+## E) Invalidation and keying
+
+* **Time-based**: global TTL = 15 minutes for home lists.
+* **Event-based** (optional): invalidate on sign-out or when a critical feature flag changes.
+* **Keying**: include filters (e.g., category, campus) in the cache key when the same screen supports multiple datasets.
+
+## F) Error handling and fallbacks
+
+* **Network failure** with existing cache → serve cached data; show subtle banner “Showing cached data”.
+* **Network failure** without cache (cold start) → empty state with retry.
+* **Deserialization errors** → clear the broken entry and retry network on next attempt.
+
+## G) Security and privacy
+
+* Cache contains only **non-sensitive, public** lists for home screens.
+* Session and PII remain in their dedicated secure store (§5A).
+
+## H) Alignment
+
+This cache-then-network strategy integrates with:
+
+* **Eventual connectivity A/B**: cache provides continuity offline; login resume uses the same cached lists.
+* **Concurrency §4**: parsing on `compute()` ensures cache reads don’t block the main thread.
 
 # 8. Repository and Workflow
 # 9. Delivery and Real Device Testing
