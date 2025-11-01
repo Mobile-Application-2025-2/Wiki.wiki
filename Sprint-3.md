@@ -399,6 +399,6 @@ Future<void> _refreshProducts(Box box) async {
 This cache-then-network strategy integrates with:
 
 * **Eventual connectivity A/B**: cache provides continuity offline; login resume uses the same cached lists.
-* **Concurrency §4**: parsing on `compute()` ensures cache reads don’t block the main thread.
+* **Concurrency**: parsing on `compute()` ensures cache reads don’t block the main thread.
 
 # 8. Ethics video
