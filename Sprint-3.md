@@ -1,4 +1,19 @@
-# [MS1](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-3-MS1)
-# [MS2](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-3-MS2)
-# [MS3](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-3-MS3)
-# [MS4](https://github.com/Mobile-Application-2025-2/app/wiki/Sprint-3-MS4)
+# 1. Resumen del Sprint
+
+# 2. Funcionalidades entregadas
+
+# 3. Business Question (BQ)
+
+# 4. Estrategia de Eventual Connectivity
+
+# 5. Estrategia de Local Storage
+
+# 6. Estrategia de Multi-Threading / Concurrency
+
+# 7. Estrategia de Caching
+
+# 8. Repositorio y flujo de trabajo
+
+# 9. Entrega y pruebas en dispositivo real
+
+# 10. Checklist para Viva Voce
