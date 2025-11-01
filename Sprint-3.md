@@ -81,17 +81,6 @@ These updates ensure the app is stable, scalable, and aligned with the sprint’
 - **Repository layer:** manages cache TTL and API access, serving cached data first and refreshing when online.
 - **UI elements:** offline banner, pull-to-refresh, and empty-state placeholders for cold-start offline mode.
 
----
-
-## Demo plan (Viva Voce)
-1) **Home cache-first scenario**
-   - Launch the app in airplane mode with a prepopulated cache → the list loads instantly with an offline banner.
-   - Disable airplane mode → perform pull-to-refresh → list updates with new data; TTL refresh is logged.
-
-2) **Login resume scenario**
-   - Case 1: valid stored session → start offline → user navigates to cached home in read-only mode.
-   - Case 2: no valid session → start offline → login button is disabled and “No connection” banner shown.
-
 
 # 3. Business Question (BQ)
 
@@ -112,26 +101,97 @@ These updates ensure the app is stable, scalable, and aligned with the sprint’
 
 
 # 4. Eventual Connectivity Strategy
-Primary strategy: Offline-first Cart and Favorites (Outbox pattern + Cache-then-Network)
 
-What it covers:
-1. Adding or removing items from the shopping cart while offline.
-2. Marking or unmarking products as favorites while offline.
-3. Viewing cached product lists even when the connection is unstable.
+We apply lightweight concurrency techniques to the existing app screens (`home_buyer`, `home_page_buyer`, `login`) to improve responsiveness and reduce blocking operations. These strategies are simple to implement and maintain while being fully compatible with the current repository and caching design.  
 
-Architecture:
-- Local storage: Hive database stores pending operations (outbox table) and cached data (products, favorites, cart).
-- Outbox pattern: each local mutation (add/remove favorite or cart item) generates an operation record with an operation ID, type (CART/FAV), method (POST/DELETE), payload, and retries counter.
-- SyncService: listens for network state changes through ConnectivityService. When online, it dequeues pending operations and synchronizes them with the backend (Supabase).
-- Conflict resolution: idempotent operations (unique opId) + last-write-wins policy to maintain consistency.
+## A) Background parsing and ranking with `compute()` (Isolates)
+**Views:** home_buyer, home_page_buyer
 
-UI behavior:
-- When offline, users can continue interacting with their cart or favorites.
-- The app displays a banner: “You are offline — actions will sync later.”
-- Once the connection is restored, a toast “Changes synced successfully” appears and the pending queue clears.
+**Goal**  
+Keep the UI responsive when handling large product or business lists by moving JSON decoding, mapping, and sorting to a background isolate.
 
-Why this works well:
-It ensures a consistent experience in unstable university Wi-Fi environments. The user interface stays responsive, and data eventually converges with the backend once connectivity is restored.
+**Design**
+- The main isolate fetches cached or remote data.
+- A helper function runs inside `compute()` to parse and sort the data in a background isolate.
+- The UI displays a loading skeleton while parsing occurs, then renders the processed list once completed.
+
+**Implementation Example**
+
+```dart
+final raw = await dataSource.getProductsRaw();
+
+// Offload heavy processing
+final uiModels = await compute(_parseAndSortProducts, raw);
+
+state = state.copyWith(products: uiModels);
+
+List<ProductUI> _parseAndSortProducts(String rawJson) {
+  final list = (jsonDecode(rawJson) as List).cast<Map<String, dynamic>>();
+  final models = list.map(Product.fromJson).toList();
+  models.sort((a, b) => b.popularity.compareTo(a.popularity));
+  return models.map(ProductUI.fromDomain).toList();
+}
+````
+
+**Why this works**
+
+* Prevents UI freezing during JSON parsing and sorting.
+* Uses Flutter’s built-in `compute()` API—simple and efficient for the current data scale.
+* Requires minimal changes to the existing home screen ViewModel.
+
+**User Experience**
+
+* Home screens render cached data immediately.
+* While background parsing runs, a skeleton loader provides visual feedback.
+* Once completed, the processed list replaces the placeholder seamlessly.
+
+---
+
+## B) Parallel data fetching with `Future.wait`
+
+**Views:** home_buyer, home_page_buyer
+
+**Goal**
+Load multiple independent datasets (businesses, products, categories) concurrently instead of sequentially, reducing total wait time on the home screens.
+
+**Design**
+
+* Launch multiple asynchronous repository calls in parallel.
+* Await all results together using `Future.wait`.
+* Combine and process the results once all futures complete.
+
+**Implementation Example**
+
+```dart
+final results = await Future.wait([
+  repository.getBusinessesRaw(),
+  repository.getProductsRaw(),
+  repository.getCategoriesRaw(),
+]);
+
+final businesses = await compute(_parseBusinesses, results[0]);
+final products = await compute(_parseAndSortProducts, results[1]);
+final categories = parseCategories(results[2]);
+
+emit(HomeState(
+  businesses: businesses,
+  products: products,
+  categories: categories,
+));
+```
+
+**Why this works**
+
+* Executes multiple network or cache reads concurrently, reducing load time.
+* Complements background processing with `compute()` for better responsiveness.
+* Integrates cleanly into the existing architecture without modifying the UI layer.
+
+**User Experience**
+
+* The home screen loads faster and remains smooth while multiple operations run in parallel.
+* Pull-to-refresh can reuse the same logic to reload data efficiently.
+
+
 
 # 5. Local Storage Strategy
 # 6. Multi-Threading / Concurrency Strategy
