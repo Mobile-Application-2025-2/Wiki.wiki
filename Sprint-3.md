@@ -26,9 +26,6 @@ During this sprint, we finalized all functionalities initially developed in Spri
 
 These updates ensure the app is stable, scalable, and aligned with the sprint’s technical goals before adding advanced features like caching and concurrency.
 
-
-# 2. Delivered Functionalities
-```markdown
 # 2. Eventual Connectivity Strategy
 
 ## A) Catalog/Home read flow with cache-then-network
