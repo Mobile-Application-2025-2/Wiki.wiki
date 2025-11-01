@@ -194,6 +194,149 @@ emit(HomeState(
 
 
 # 5. Local Storage Strategy
+
+We adopt a simple, reliable local storage layer focused on the current screens (`login`, `home_buyer`, `home_page_buyer`) to persist session data and cache home content. This satisfies the sprint requirement to implement at least one local storage strategy. 
+
+## A) Session persistence for offline resume (login)
+**Purpose**  
+Allow returning users to access a read-only home while offline if a valid session exists locally (ties to Eventual Connectivity B).
+
+**Store**  
+- Box/table: `session_local`  
+- Fields:  
+  - `accessToken` (string)  
+  - `refreshToken` (string, optional)  
+  - `expiresAt` (ISO-8601)  
+  - `userId` (string)
+
+**Behavior**  
+- On successful login, write/refresh the session entry.  
+- On app start: if `now < expiresAt`, route to cached home; otherwise keep user on login.  
+- Never writes credentials in plain text logs.
+
+**Example (Dart)**
+```dart
+class SessionLocal {
+  final String accessToken;
+  final DateTime expiresAt;
+  final String userId;
+  SessionLocal(this.accessToken, this.expiresAt, this.userId);
+}
+
+final box = await Hive.openBox('session_local');
+
+Future<void> saveSession(SessionLocal s) async {
+  await box.put('session', {
+    'accessToken': s.accessToken,
+    'expiresAt': s.expiresAt.toIso8601String(),
+    'userId': s.userId,
+  });
+}
+
+SessionLocal? readSession() {
+  final m = box.get('session');
+  if (m == null) return null;
+  final exp = DateTime.parse(m['expiresAt'] as String);
+  if (DateTime.now().isAfter(exp)) return null;
+  return SessionLocal(m['accessToken'] as String, exp, m['userId'] as String);
+}
+````
+
+**Edge cases**
+
+* Expired token offline → stay on login with disabled submit.
+* Token invalidated server-side → clear local storage on the next online check.
+
+---
+
+## B) Cache-then-Network data cache (home screens)
+
+**Purpose**
+Render `home_buyer` / `home_page_buyer` instantly from local cache and refresh when online (ties to Eventual Connectivity A).
+
+**Stores**
+
+* Box/table: `business_cache`
+
+  * `payload` (JSON string), `savedAt` (ISO-8601)
+* Box/table: `products_cache`
+
+  * `payload` (JSON string), `savedAt` (ISO-8601)
+* Constant: `TTL = 15 minutes`
+
+**Behavior**
+
+* Repository first returns cached payload (if any).
+* If online and `now - savedAt > TTL` (or user pull-to-refresh), fetch remote → replace cache → notify UI.
+* Cache only stores list data needed by home; details pages (if added later) can reuse the same pattern.
+
+**Example (Dart)**
+
+```dart
+Future<List<ProductUI>> getProducts() async {
+  final box = await Hive.openBox('products_cache');
+  final cached = box.get('list');
+  if (cached != null) {
+    final savedAt = DateTime.parse(cached['savedAt'] as String);
+    final data = cached['payload'] as String;
+    // Parse on a background isolate
+    final ui = await compute(_parseAndSortProducts, data);
+    if (DateTime.now().difference(savedAt) <= const Duration(minutes: 15)) {
+      return ui; // fresh cache
+    }
+    // stale cache: return now, refresh in background
+    _refreshProducts(box); // fire & forget
+    return ui;
+  } else {
+    // cold start: try network, else empty state
+    final remote = await api.fetchProductsJson();
+    await box.put('list', {'payload': remote, 'savedAt': DateTime.now().toIso8601String()});
+    return await compute(_parseAndSortProducts, remote);
+  }
+}
+
+Future<void> _refreshProducts(Box box) async {
+  final remote = await api.fetchProductsJson();
+  await box.put('list', {'payload': remote, 'savedAt': DateTime.now().toIso8601String()});
+  // notify listeners via your state management (e.g., ChangeNotifier/Provider)
+}
+```
+
+**Edge cases**
+
+* Cold-start + offline + no cache → show empty state with offline banner and retry when network returns.
+* Deserialization failure → clear entry and fall back to remote on next attempt.
+
+---
+
+## C) Write-ahead for minimal user actions (optional, low-effort)
+
+**Purpose**
+Queue tiny local flags (e.g., a lightweight “recently viewed” list) without requiring network.
+
+* Box/table: `recent_views` (list of product IDs with timestamps)
+* Uses the same TTL or a max length cap (e.g., keep last 50).
+
+This optional micro-feature improves UX without new screens and leverages the same local storage layer.
+
+---
+
+## Security & privacy notes
+
+* Do not log tokens or PII.
+* Consider `HiveAesCipher` (or OS keystore) for encrypting sensitive session fields on release builds.
+* Provide a “Sign out” action that clears `session_local` and volatile caches.
+
+---
+
+## Alignment with Sprint 3
+
+This local storage design provides:
+
+1. **Session persistence** to support offline resume at login, and
+2. **Cache-then-Network** lists for instant rendering on home screens—fulfilling the requirement to implement at least one local storage strategy for the mobile app.
+
+
 # 6. Multi-Threading / Concurrency Strategy
 # 7. Caching Strategy
 Primary strategy: Cache-then-Network Repository pattern
