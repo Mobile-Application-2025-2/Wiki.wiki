@@ -1,4 +1,32 @@
 # 1. Sprint Summary
+
+During this sprint, we finalized all functionalities initially developed in Sprint 2 and incorporated improvements based on the Viva Voce feedback.
+
+## Completed functionalities from Sprint 2
+- **User authentication and registration:** Full integration with Supabase Auth, including email verification and session persistence.
+- **Student verification:** Refactored Student Code module using the MVVM architecture, ensuring validation through camera capture and text input.
+- **Explore view:** Allows users to browse businesses and products filtered by category, price, or popularity.
+- **Shopping cart:** Supports adding, editing, and removing products, now extended with offline-first capability (Outbox pattern).
+- **Favorites system:** Users can mark and unmark products as favorites, with automatic synchronization once connectivity is restored.
+- **User profile:** Displays basic user information, editable from local storage for instant feedback.
+- **Business analytics integration:** Initial dashboard endpoints connected to the database to collect metrics for the defined Business Questions (BQs).
+
+## Improvements based on Viva Voce feedback
+1. **UI consistency:** Unified color palette, typography, and component spacing across screens to meet Material Design guidelines.
+2. **Navigation flow:** Fixed route transitions between Login → Student Code → Home screens to ensure smoother UX.
+3. **Data validation:** Added client-side validation for user inputs (email, student code, product forms).
+4. **State management:** Refactored several modules to fully follow the MVVM pattern, separating logic (ViewModel) from UI (View).
+5. **Error handling:** Introduced snackbar alerts and try/catch wrappers in API calls to manage network and validation errors.
+6. **Performance:** Reduced initial loading time by caching assets and using lazy-loading for images.
+
+## New additions for Sprint 3
+- **Offline-first support (Eventual Connectivity):** Added Outbox pattern for Cart and Favorites.
+- **Caching and Local Storage:** Integrated Hive for persistent data and cache-then-network strategy for product listings.
+- **Threading optimization:** Introduced concurrency with `compute()` and background synchronization to prevent UI blocking.
+
+These updates ensure the app is stable, scalable, and aligned with the sprint’s technical goals before adding advanced features like caching and concurrency.
+
+
 # 2. Delivered Functionalities
 # 3. Business Question (BQ)
 
