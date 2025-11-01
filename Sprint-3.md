@@ -99,8 +99,7 @@ These updates ensure the app is stable, scalable, and aligned with the sprint’
 | 11 | How many people decide to visit a business after searching for it in the app? | 4 – Data-driven benefits | María Paula |
 | 12 | How frequently do users use the map feature within the app? | 3 – Feature analysis | César |
 
-
-# 4. Eventual Connectivity Strategy
+#4. multi-threading/concurrency strategy 
 
 We apply lightweight concurrency techniques to the existing app screens (`home_buyer`, `home_page_buyer`, `login`) to improve responsiveness and reduce blocking operations. These strategies are simple to implement and maintain while being fully compatible with the current repository and caching design.  
 
