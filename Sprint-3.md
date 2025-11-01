@@ -402,3 +402,5 @@ This cache-then-network strategy integrates with:
 * **Concurrency**: parsing on `compute()` ensures cache reads don’t block the main thread.
 
 # 8. Ethics video
+
+https://youtu.be/zoxvpE6Pyyo
