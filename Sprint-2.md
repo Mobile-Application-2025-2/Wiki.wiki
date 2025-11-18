@@ -380,3 +380,9 @@ Failure:
 
 # Ethics video
 https://uniandes-my.sharepoint.com/personal/c_avellanedac_uniandes_edu_co/_layouts/15/stream.aspx?id=%2Fpersonal%2Fc_avellanedac_uniandes_edu_co%2FDocuments%2FVideo%20Etica%20Sprint%202%20GN43%2Emov&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&ga=1&referrer=StreamWebApp%2EWeb&referrerScenario=AddressBarCopied%2Eview%2E84c7b024-37ab-4c22-ab68-c9b258403c81&isDarkMode=true
+
+## YOUTUBE: 
+https://youtu.be/GXVHZZ0LRoU
+
+## IMAGE: 
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/e8039913-637e-4269-a788-8f324b20b8c0" />
