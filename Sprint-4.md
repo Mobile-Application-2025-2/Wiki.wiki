@@ -624,3 +624,6 @@ Caching is applied at multiple layers to reduce latency, network usage and memor
     - Caches product information and images.
   - Cart (Kotlin):
     - Caches cart state persistently so items are preserved.
+
+Ethics video: 
+https://youtu.be/tO3oVC-vyUY
